@@ -1,0 +1,50 @@
+join montclair right
+montclair: Well, well… the Church sends me another shepherd.
+montclair (Arrogant laugh): HaHaHaHaHa! HaHAHAHA!
+montclair (Smirk): Ah… Tell me, Father. Are you here to save my soul, or to censor my pen?
+montclair: I do so hope it’s the latter. Nothing spices my imagination quite like resistance.
+montclair: Sit. Let us test each other, hm? I promise. I only bite when asked.
+- Refuse to sit. | [corruption="10" piety="5"]
+	jump Refusal
+- Sit. | [corruption="10"]
+	jump Sit
+- Sit and meet his grin. | [tenderness="10" corruption="10" flirted_back="true"]
+	jump Flirt
+label Refusal
+leave montclair
+join player right
+player (Neutral): I am Father {player_name}. If you seek confession, you may do so in the chapel’s booth.
+leave player [animation="Instant Out"]
+join montclair right
+montclair (Smirk): "Very well, Father. If your ears hunger for filth, you’ll find me soon enough.
+leave montclair [animation="Instant Out"]
+jump Normal
+label Sit
+montclair (Smirk): Oh, Father! At last, a man with courage… or curiosity.
+montclair: Tell me.
+montclair: Do you blush under the collar, or are you the kind who hides fire beneath ashes?
+leave montclair [animation="Instant Out"]
+jump Normal
+label Flirt
+montclair (Smirk): Oh, Father! At last, a man with courage… or curiosity.
+montclair: Tell me.
+montclair: Do you blush under the collar, or are you the kind who hides fire beneath ashes?
+leave montclair [animation="Instant Out"]
+join player right
+player: Perhaps you’d like to find out.
+leave player [animation="Instant Out"]
+join montclair right
+montclair (Shocked): !
+leave montclair [animation="Instant Out"]
+jump Normal
+label Normal
+Father?
+[wait time="0.5"]
+- Turn around.
+leave player [animation="Instant Out"]
+join sister_agnes right
+sister_agnes: The confessional awaits. It is time you go there.
+leave sister_agnes [animation="Instant Out"]
+join montclair (Neutral) right
+montclair: Run along, lamb.
+leave montclair

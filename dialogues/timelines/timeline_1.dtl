@@ -1,0 +1,23 @@
+join director_moreau right
+director_moreau: Ah! There you are! Our long-waited priest.
+director_moreau: Forgive me. Your name again?
+[text_input text="" var="player_name"]
+leave director_moreau [animation="Instant Out"]
+join player right
+player: {player_name}.
+leave player [animation="Instant Out"]
+join director_moreau right
+director_moreau: Yes, yes… Father {player_name}! That’s it.
+director_moreau: Welcome to Saint-Sépulcre Asylum!
+director_moreau: Forgive my poor memory. It’s not the first time I’ve brought a priest like you to my office this week...
+director_moreau: You see, people quit the moment they step foot in here.
+director_moreau (Serious): Your predecessor… Well, he didn’t last long. Disappeared, they say. Some say he quit.
+director_moreau: Others… say he took his own life.
+director_moreau: Truth is, Father, this place can rot a man from the inside.
+director_moreau (Neutral): But enough introductions. There is one patient in particular who… complicates things.
+director_moreau (Serious): You’ll meet him soon enough.
+director_moreau: His name… I trust you’ve heard it whispered before.
+director_moreau: The infamous…
+director_moreau: De Montclair.
+director_moreau (Serious & point): He’s in Room 12. But before you see him, you must meet Sister Agnès. She’ll explain your duties henceforward.
+leave director_moreau

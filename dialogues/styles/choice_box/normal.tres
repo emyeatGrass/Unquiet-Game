@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://ccnefn7iglmay"]
+
+[ext_resource type="Texture2D" uid="uid://cp8f6dqdic1ar" path="res://assets/style/choice_box/normal.png" id="1_ywhd2"]
+
+[resource]
+content_margin_left = 60.0
+content_margin_top = 70.0
+content_margin_right = 60.0
+content_margin_bottom = 70.0
+texture = ExtResource("1_ywhd2")

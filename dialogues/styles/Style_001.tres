@@ -1,0 +1,89 @@
+[gd_resource type="Resource" script_class="DialogicStyle" format=3 uid="uid://hwbeyjngcq7k"]
+
+[ext_resource type="PackedScene" uid="uid://cqpb3ie51rwl5" path="res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.tscn" id="1_xxanm"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_ouv8i"]
+[ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="3_21dis"]
+[ext_resource type="PackedScene" uid="uid://cy1y14inwkplb" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Portraits/vn_portrait_layer.tscn" id="4_gle8h"]
+[ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="5_yhnlw"]
+[ext_resource type="PackedScene" uid="uid://bquja8jyk8kbr" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Textbox/vn_textbox_layer.tscn" id="6_fucxg"]
+[ext_resource type="PackedScene" uid="uid://dsbwnp5hegnu3" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn" id="7_ywwgu"]
+[ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="8_v5yjw"]
+[ext_resource type="PackedScene" uid="uid://cvgf4c6gg0tsy" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn" id="9_f54n2"]
+[ext_resource type="PackedScene" uid="uid://lx24i8fl6uo" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn" id="10_puam7"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="11_3fmm6"]
+
+[sub_resource type="Resource" id="Resource_3nr16"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("1_xxanm")
+
+[sub_resource type="Resource" id="Resource_sgtn5"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("3_21dis")
+
+[sub_resource type="Resource" id="Resource_r81qn"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("4_gle8h")
+
+[sub_resource type="Resource" id="Resource_ctekg"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("5_yhnlw")
+
+[sub_resource type="Resource" id="Resource_ky6vv"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("6_fucxg")
+overrides = {
+"autoadvance_progressbar": "false",
+"box_color_custom": "Color(1, 1, 1, 1)",
+"box_color_use_global": "false",
+"box_panel": "\"res://dialogues/styles/textbox/box.tres\"",
+"box_size": "Vector2(1974, 346)",
+"name_label_box_modulate": "Color(1, 1, 1, 1)",
+"name_label_box_offset": "Vector2(250, 60)",
+"name_label_box_panel": "\"res://dialogues/styles/textbox/label.tres\"",
+"name_label_box_use_global_color": "false",
+"name_label_custom_font_size": "38.0",
+"name_label_use_global_font": "false",
+"name_label_use_global_font_size": "false",
+"next_indicator_position_offset": "Vector2(-50, -40)",
+"text_custom_color": "Color(0.85882354, 0.79607844, 0.72156864, 1)",
+"text_size": "28.0",
+"text_use_global_color": "false",
+"text_use_global_size": "false"
+}
+
+[sub_resource type="Resource" id="Resource_p8nqs"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("7_ywwgu")
+
+[sub_resource type="Resource" id="Resource_el8wk"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("8_v5yjw")
+overrides = {
+"font_size_custom": "24.0",
+"font_size_use_global": "false"
+}
+
+[sub_resource type="Resource" id="Resource_rtaxa"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("9_f54n2")
+
+[sub_resource type="Resource" id="Resource_23ojq"]
+script = ExtResource("2_ouv8i")
+scene = ExtResource("10_puam7")
+
+[resource]
+script = ExtResource("11_3fmm6")
+name = "Style_001"
+layer_list = Array[String](["10", "12", "13", "11", "14", "15", "16", "17"])
+layer_info = {
+"": SubResource("Resource_3nr16"),
+"10": SubResource("Resource_sgtn5"),
+"11": SubResource("Resource_r81qn"),
+"12": SubResource("Resource_ctekg"),
+"13": SubResource("Resource_ky6vv"),
+"14": SubResource("Resource_p8nqs"),
+"15": SubResource("Resource_el8wk"),
+"16": SubResource("Resource_rtaxa"),
+"17": SubResource("Resource_23ojq")
+}
+metadata/_latest_layer = "13"

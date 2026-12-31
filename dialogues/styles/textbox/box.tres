@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://bei505d4ow7j8"]
+
+[ext_resource type="Texture2D" uid="uid://sax1h0pcbeko" path="res://assets/style/textbox/box.png" id="1_y224j"]
+
+[resource]
+content_margin_left = 290.0
+content_margin_top = 170.0
+content_margin_right = 815.0
+content_margin_bottom = 80.0
+texture = ExtResource("1_y224j")

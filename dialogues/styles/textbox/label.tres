@@ -1,0 +1,11 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://cgnocj61i6liy"]
+
+[ext_resource type="Texture2D" uid="uid://tvnwcqtc2bt0" path="res://assets/style/textbox/label.png" id="1_4yvjy"]
+
+[resource]
+content_margin_left = 150.0
+content_margin_top = 30.0
+content_margin_right = 150.0
+content_margin_bottom = 30.0
+texture = ExtResource("1_4yvjy")
+axis_stretch_horizontal = 2

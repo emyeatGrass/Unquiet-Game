@@ -1,0 +1,50 @@
+join sister_agnes right
+[wait time="0.7"]
+sister_agnes (Neutral bow): Welcome, Father {player_name}. I’ve been expecting you.
+sister_agnes (Neutral): Your duties here are simple… on paper.
+sister_agnes: You will offer confession, prayer, and guide the lost, preventing them from drowning in their madness.
+sister_agnes: Some need scriptures. Others only need a listening ear.
+sister_agnes: But there are those who test us. Those who… corrupt.
+sister_agnes (Serious): You heard of De Montclair… he’s different. Charismatic, dangerous, persuasive.
+sister_agnes: Keep your wits about you. He influences others faster than one realizes.
+- “I understand. I will do my best.” | [piety="1"]
+	jump Piety
+- "And if he resists my guidance?” | [cruelty="1"]
+	jump Cruelty
+- “Why me? Why this place?” | [corruption="1"]
+	jump Corruption
+label Piety
+leave sister_agnes [animation="Instant Out"]
+join player right
+player: I understand. I will do my best.
+leave player [animation="Instant Out"]
+join sister_agnes right
+sister_agnes (Neutral): Good. Steady minds are rare here. You’ll need it.
+jump Normal
+label Cruelty
+leave sister_agnes [animation="Instant Out"]
+join player right
+player: And if he resists my guidance?
+leave player [animation="Instant Out"]
+join sister_agnes (Serious) right
+sister_agnes: Then you observe, judge, and act wisely. Force is a last resort, Father.
+jump Normal
+label Corruption
+leave sister_agnes [animation="Instant Out"]
+join player right
+player (Neutral): Why me? Why this place?
+leave player [animation="Instant Out"]
+join sister_agnes right
+sister_agnes (Neutral): The asylum chooses whom it tests. And you, Father, chosen by God, are worthy of the challenge.
+jump Normal
+label Normal
+sister_agnes (Neutral keyring): Take this.
+- Take the keyring.
+sister_agnes (Neutral): We have a modest office prepared for you here, and quarters nearby for you to rest.
+sister_agnes: And yes, Father, you’ll sleep here.
+sister_agnes: The asylum does not permit its clergy to come and go freely.
+sister_agnes (Serious): Too many things… happen at night.
+[wait time="1.0"]
+sister_agnes (Neutral): If you have questions, ask me. If you have doubts, pray. That is all I can give you.
+sister_agnes: Room 12 is your first visit. Watch, listen, and do not underestimate him.
+leave sister_agnes
