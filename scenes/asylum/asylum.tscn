@@ -80,6 +80,7 @@
 [ext_resource type="PackedScene" uid="uid://bi7khbht1e38g" path="res://assets/environment/wrong_house/models/glb/crate.glb" id="75_knxri"]
 [ext_resource type="PackedScene" uid="uid://pjbichfau4di" path="res://assets/environment/gothic_library/Converted_GLB/Props/GL_Prop_Bowl_Clay.glb" id="76_ddpxj"]
 [ext_resource type="PackedScene" uid="uid://dc2kfxywe243s" path="res://assets/environment/abandoned_hospital/stretcher_bloody.glb" id="82_w6bfi"]
+[ext_resource type="PackedScene" uid="uid://0cqjuk0rof8g" path="res://assets/environment/hoakit/GLB/cell_bed.glb" id="83_1d3y4"]
 [ext_resource type="PackedScene" uid="uid://b0n1fhlqnnov0" path="res://assets/environment/hoakit/GLB/shelf_jars.glb" id="83_5shuy"]
 [ext_resource type="Script" uid="uid://c7vre6nbv0qa7" path="res://scenes/asylum/psx_scene_style.gd" id="psx_style"]
 
@@ -2544,7 +2545,7 @@ transform = Transform3D(-1, -7.642742e-15, 8.742278e-08, 0, -1, -8.742278e-08, 8
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 4, 4, 5)
 
 [node name="GL_Asset_Ceiling_3x1_Length" parent="Map/Floor1/Quarters/Ceiling" unique_id=2098164128 instance=ExtResource("37_3ln10")]
-transform = Transform3D(1.222946e-07, -5.9564077e-15, -2.686375, -8.152974e-08, -0.7793548, -1.0265634e-14, -0.9325916, 6.813336e-08, -3.522755e-07, -0.05995536, 2.0594025, 2.782322)
+transform = Transform3D(1.222946e-07, -5.9564077e-15, -2.06105, -8.152974e-08, -0.7793548, -7.876036e-15, -0.9325916, 6.813336e-08, -2.7027403e-07, -0.05995536, 2.0594025, 2.782322)
 
 [node name="Props" type="Node3D" parent="Map/Floor1/Quarters" unique_id=262185130]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
@@ -2656,28 +2657,28 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -1.4864635, 2)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -1.4864635, 2)
 
 [node name="GL_Panel_Floor_Stone19" parent="Map/Floor1/Staircase/Floor" unique_id=407170200 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.119784, -2.980595, 6.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -2.980595, 6.9579434)
 
 [node name="GL_Panel_Floor_Stone20" parent="Map/Floor1/Staircase/Floor" unique_id=1239456156 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1197844, -2.980595, 6.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -2.980595, 6.9579434)
 
 [node name="GL_Panel_Floor_Stone21" parent="Map/Floor1/Staircase/Floor" unique_id=1616837776 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1197844, -2.980595, 6.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -2.980595, 6.9579434)
 
 [node name="GL_Panel_Floor_Stone22" parent="Map/Floor1/Staircase/Floor" unique_id=482696796 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.119784, -2.980595, 5.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -2.980595, 5.9579434)
 
 [node name="GL_Panel_Floor_Stone23" parent="Map/Floor1/Staircase/Floor" unique_id=714214242 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.119784, -2.980595, 6.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -2.980595, 6.9579434)
 
 [node name="GL_Panel_Floor_Stone24" parent="Map/Floor1/Staircase/Floor" unique_id=1554439185 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.119784, -2.980595, 5.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -2.980595, 5.9579434)
 
 [node name="GL_Panel_Floor_Stone25" parent="Map/Floor1/Staircase/Floor" unique_id=209021458 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1197844, -2.980595, 5.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -2.980595, 5.9579434)
 
 [node name="GL_Panel_Floor_Stone26" parent="Map/Floor1/Staircase/Floor" unique_id=961419821 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1197844, -2.980595, 5.9579434)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -2.980595, 5.9579434)
 
 [node name="GL_Panel_Floor_Stone_Edge_01" parent="Map/Floor1/Staircase/Floor" unique_id=2028937178 instance=ExtResource("55_3h2ip")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, 1.5, 2)
@@ -2737,7 +2738,7 @@ transform = Transform3D(-1.6244566, 0, -6.334285e-07, 0, 1.5179389, 0, 7.100725e
 transform = Transform3D(-1.6244566, 0, -6.334285e-07, 0, 1.5179389, 0, 7.100725e-07, 0, -1.4491155, 9.299789, -6.0026345, 3.8139)
 
 [node name="stairs12" parent="Map/Floor1/Staircase/Floor" unique_id=1149653342 instance=ExtResource("69_oipq4")]
-transform = Transform3D(1.5183938, 0, 7.6011406e-07, 0, 1.5179389, 0, -7.964531e-07, 0, 1.4491154, 6.7519994, -1.4900727, 3.2315116)
+transform = Transform3D(1.5183938, 0, 7.6011406e-07, 0, 1.5179389, 0, -7.964531e-07, 0, 1.4491154, 6.7519994, -1.4900727, 3.1801)
 
 [node name="stairs14" parent="Map/Floor1/Staircase/Floor" unique_id=1042660483 instance=ExtResource("69_oipq4")]
 transform = Transform3D(1.5183938, 0, 7.6011406e-07, 0, 1.5179389, 0, -7.964531e-07, 0, 1.4491154, 6.7519994, -4.518173, 3.2315116)
@@ -3140,6 +3141,30 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, 
 [node name="GL_Panel_Wall_Mid_Column109" parent="Map/Floor1/Staircase/Walls" unique_id=70799007 instance=ExtResource("9_m5qlg")]
 transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 10, -2, 7)
 
+[node name="GL_Panel_Wall_Mid_Column123" parent="Map/Floor1/Staircase/Walls" unique_id=261110647 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 10, -1, 6.98)
+
+[node name="GL_Panel_Wall_Mid_Column124" parent="Map/Floor1/Staircase/Walls" unique_id=120723809 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 10, -2, 6.98)
+
+[node name="GL_Panel_Wall_Mid_Column126" parent="Map/Floor1/Staircase/Walls" unique_id=526070342 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.172251e-07, 0, 1, 0, -1.172251e-07, 0, 1, 8, -1, 6.98)
+
+[node name="GL_Panel_Wall_Mid_Column128" parent="Map/Floor1/Staircase/Walls" unique_id=1702659247 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.172251e-07, 0, 1, 0, -1.172251e-07, 0, 1, 8, -2, 6.98)
+
+[node name="GL_Panel_Wall_Mid_Column129" parent="Map/Floor1/Staircase/Walls" unique_id=808028310 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 8, -1, 6.98)
+
+[node name="GL_Panel_Wall_Mid_Column130" parent="Map/Floor1/Staircase/Walls" unique_id=2131355716 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 8, -2, 6.98)
+
+[node name="GL_Panel_Wall_Mid_Column131" parent="Map/Floor1/Staircase/Walls" unique_id=177822304 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.172251e-07, 0, 1, 0, -1.172251e-07, 0, 1, 6, -1, 6.98)
+
+[node name="GL_Panel_Wall_Mid_Column132" parent="Map/Floor1/Staircase/Walls" unique_id=1127731205 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.172251e-07, 0, 1, 0, -1.172251e-07, 0, 1, 6, -2, 6.98)
+
 [node name="GL_Panel_Wall_Mid119" parent="Map/Floor1/Staircase/Walls" unique_id=5747099 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, -2, 4)
 
@@ -3430,6 +3455,9 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.04
 
 [node name="GL_Panel_Wall_Mid89" parent="Map/Floor1/Staircase/Walls" unique_id=2042026381 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.0494046, -1, 5.0561748)
+
+[node name="GL_Panel_Wall_Mid466" parent="Map/Floor1/Staircase/Walls" unique_id=950769950 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, -2, 5)
 
 [node name="GL_Panel_Wall_Mid59" parent="Map/Floor1/Staircase/Walls" unique_id=1804029941 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.0494046, 1, 5.0561748)
@@ -3739,6 +3767,27 @@ transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 7.5,
 
 [node name="GL_Panel_Wall_Mid234" parent="Map/Floor1/Staircase/Walls" unique_id=640149260 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 7.5, -1, 5)
+
+[node name="GL_Panel_Wall_Mid471" parent="Map/Floor1/Staircase/Walls" unique_id=1755975328 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 7.5, 0, 5)
+
+[node name="GL_Panel_Wall_Mid472" parent="Map/Floor1/Staircase/Walls" unique_id=1387174614 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 7.5, 1, 5)
+
+[node name="GL_Panel_Wall_Mid473" parent="Map/Floor1/Staircase/Walls" unique_id=1021488678 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 7.5, 2, 5)
+
+[node name="GL_Panel_Wall_Mid467" parent="Map/Floor1/Staircase/Walls" unique_id=1299651874 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 6.5, -1.5, 5.012434)
+
+[node name="GL_Panel_Wall_Mid468" parent="Map/Floor1/Staircase/Walls" unique_id=148910723 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 6.5, -1, 5.008611)
+
+[node name="GL_Panel_Wall_Mid469" parent="Map/Floor1/Staircase/Walls" unique_id=116555920 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 5.5, -1.5, 5.012434)
+
+[node name="GL_Panel_Wall_Mid470" parent="Map/Floor1/Staircase/Walls" unique_id=1593451087 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 5.5, -1, 5.008611)
 
 [node name="GL_Panel_Wall_Mid235" parent="Map/Floor1/Staircase/Walls" unique_id=434972241 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, 7.5, -3, 5)
@@ -4427,104 +4476,26 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.5,
 [node name="GL_Asset_Corridor_Alcove_2x3_EndOpening2" parent="Map/Floor1/Staircase/Walls" unique_id=1217185018 instance=ExtResource("22_adjyi")]
 transform = Transform3D(0.91506505, 0, 0, 0, 1, 0, 0, 0, 1, 3.836935, 10.155472, 5.985361)
 
-[node name="GL_Asset_Corridor_Alcove_2x3_EndOpening3" parent="Map/Floor1/Staircase/Walls" unique_id=832113599 instance=ExtResource("22_adjyi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 7)
+[node name="GL_Panel_Wall_Architrave_Column5" parent="Map/Floor1/Staircase/Walls" unique_id=1945679750 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -3, 6.98)
 
-[node name="GL_Panel_Wall_Mid_Column2" parent="Map/Floor1/Staircase/Walls" unique_id=1542112559 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -5, 7)
+[node name="GL_Panel_Wall_Architrave_Column7" parent="Map/Floor1/Staircase/Walls" unique_id=1399712586 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10, -3, 6.98)
 
-[node name="GL_Panel_Wall_Mid_Column8" parent="Map/Floor1/Staircase/Walls" unique_id=832934114 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5, 7)
+[node name="GL_Panel_Wall_Architrave_Column28" parent="Map/Floor1/Staircase/Walls" unique_id=243181145 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -3, 6.98)
 
-[node name="GL_Panel_Wall_Mid_Column9" parent="Map/Floor1/Staircase/Walls" unique_id=702804175 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -4, 7)
+[node name="GL_Panel_Wall_Mid_Column133" parent="Map/Floor1/Staircase/Walls" unique_id=1603041060 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.6093648e-07, 0, 1, 0, 1, 0, -1, 0, -1.6093648e-07, 6, -1, 6.98)
 
-[node name="GL_Panel_Wall_Mid_Column11" parent="Map/Floor1/Staircase/Walls" unique_id=1424054918 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5, 7)
+[node name="GL_Panel_Wall_Mid_Column134" parent="Map/Floor1/Staircase/Walls" unique_id=1608243023 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.6093648e-07, 0, 1, 0, 1, 0, -1, 0, -1.6093648e-07, 6, -2, 6.98)
 
-[node name="GL_Panel_Wall_Mid_Column14" parent="Map/Floor1/Staircase/Walls" unique_id=1859932542 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, -5, 8)
+[node name="GL_Panel_Wall_Architrave_Column29" parent="Map/Floor1/Staircase/Walls" unique_id=231157099 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, -3, 6.98)
 
-[node name="GL_Panel_Wall_Mid_Column17" parent="Map/Floor1/Staircase/Walls" unique_id=1625936309 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13, -5, 10)
-
-[node name="GL_Panel_Wall_Mid_Column18" parent="Map/Floor1/Staircase/Walls" unique_id=1362965396 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13, -4, 10)
-
-[node name="GL_Panel_Wall_Mid_Column12" parent="Map/Floor1/Staircase/Walls" unique_id=235679564 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -4, 7)
-
-[node name="GL_Panel_Wall_Mid_Column15" parent="Map/Floor1/Staircase/Walls" unique_id=1396000512 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, -4, 8)
-
-[node name="GL_Panel_Wall_Mid_Column24" parent="Map/Floor1/Staircase/Walls" unique_id=72443327 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -5, 8)
-
-[node name="GL_Panel_Wall_Mid_Column25" parent="Map/Floor1/Staircase/Walls" unique_id=2067329278 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, -5, 10)
-
-[node name="GL_Panel_Wall_Mid_Column26" parent="Map/Floor1/Staircase/Walls" unique_id=982664928 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, -4, 10)
-
-[node name="GL_Panel_Wall_Mid_Column30" parent="Map/Floor1/Staircase/Walls" unique_id=1765392305 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -4, 8)
-
-[node name="GL_Panel_Wall_Mid_Column3" parent="Map/Floor1/Staircase/Walls" unique_id=1280105729 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -4, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column" parent="Map/Floor1/Staircase/Walls" unique_id=451730772 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -3, 7)
-
-[node name="GL_Panel_Wall_Mid_Column5" parent="Map/Floor1/Staircase/Walls" unique_id=1509006957 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -5, 7)
-
-[node name="GL_Panel_Wall_Mid_Column6" parent="Map/Floor1/Staircase/Walls" unique_id=1593138903 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -4, 7)
-
-[node name="GL_Panel_Wall_Mid_Column27" parent="Map/Floor1/Staircase/Walls" unique_id=2062666641 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column28" parent="Map/Floor1/Staircase/Walls" unique_id=32115086 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column29" parent="Map/Floor1/Staircase/Walls" unique_id=305827762 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -4, 11)
-
-[node name="GL_Panel_Wall_Mid_Column32" parent="Map/Floor1/Staircase/Walls" unique_id=1479610135 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column33" parent="Map/Floor1/Staircase/Walls" unique_id=538448965 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -4, 11)
-
-[node name="GL_Panel_Wall_Mid_Column35" parent="Map/Floor1/Staircase/Walls" unique_id=1130452341 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -4, 11)
-
-[node name="GL_Panel_Wall_Mid_Column37" parent="Map/Floor1/Staircase/Walls" unique_id=76048643 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column38" parent="Map/Floor1/Staircase/Walls" unique_id=1396879289 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -4, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column4" parent="Map/Floor1/Staircase/Walls" unique_id=1945679750 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -3, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column2" parent="Map/Floor1/Staircase/Walls" unique_id=2035267521 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -3, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column3" parent="Map/Floor1/Staircase/Walls" unique_id=1399712586 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10, -3, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column5" parent="Map/Floor1/Staircase/Walls" unique_id=1975663242 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -3, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column6" parent="Map/Floor1/Staircase/Walls" unique_id=1513201835 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -3, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column7" parent="Map/Floor1/Staircase/Walls" unique_id=1878967211 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -3, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column8" parent="Map/Floor1/Staircase/Walls" unique_id=1673689432 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10, -3, 11)
+[node name="GL_Panel_Wall_Architrave_Column32" parent="Map/Floor1/Staircase/Walls" unique_id=1660647214 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -3, 6.98)
 
 [node name="Ceiling" type="Node3D" parent="Map/Floor1/Staircase" unique_id=1434846936]
 
@@ -4588,16 +4559,19 @@ transform = Transform3D(0.8219519, 3.389561e-17, -5.1608502e-08, -1.0325914e-14,
 transform = Transform3D(0.8219519, 3.389561e-17, -5.1608502e-08, -1.0325914e-14, 0.032706544, 7.2074215e-08, -4.6257433e-08, 3.4516952e-09, 1.5073725, 5.9383574, 2.7823849, 2.5455441)
 
 [node name="GL_Asset_Ceiling_2x1_Length18" parent="Map/Floor1/Staircase/Ceiling" unique_id=2017892732 instance=ExtResource("72_3h2ip")]
-transform = Transform3D(0.8219519, 3.389561e-17, -5.1608502e-08, -1.0325914e-14, 0.032706544, 7.2074215e-08, -4.625744e-08, 3.4516952e-09, 1.5073725, 6.9383564, 2.7823849, 2.5455444)
+transform = Transform3D(0.7545469, 3.389561e-17, -5.1608502e-08, -9.479127e-15, 0.032706544, 7.2074215e-08, -4.2464052e-08, 3.4516952e-09, 1.5073725, 6.9383564, 2.7823849, 2.5455444)
 
 [node name="GL_Asset_Ceiling_2x1_Length19" parent="Map/Floor1/Staircase/Ceiling" unique_id=199528957 instance=ExtResource("72_3h2ip")]
-transform = Transform3D(0.8219519, 3.389561e-17, -5.1608502e-08, -1.0325914e-14, 0.032706544, 7.2074215e-08, -4.625744e-08, 3.4516952e-09, 1.5073725, 6.938356, 2.7823849, 3.5455449)
+transform = Transform3D(0.7545469, 3.389561e-17, -5.1608502e-08, -9.479127e-15, 0.032706544, 7.2074215e-08, -4.2464052e-08, 3.4516952e-09, 1.5073725, 6.938356, 2.7823849, 3.5455449)
 
 [node name="GL_Asset_Ceiling_2x1_Length20" parent="Map/Floor1/Staircase/Ceiling" unique_id=1393453250 instance=ExtResource("72_3h2ip")]
-transform = Transform3D(0.8219519, 3.389561e-17, -5.1608502e-08, -1.0325914e-14, 0.032706544, 7.2074215e-08, -4.625744e-08, 3.4516952e-09, 1.5073725, 6.9383554, 2.782385, 4.545545)
+transform = Transform3D(0.7545469, 3.389561e-17, -5.1608502e-08, -9.479127e-15, 0.032706544, 7.2074215e-08, -4.2464052e-08, 3.4516952e-09, 1.5073725, 6.9383554, 2.782385, 4.545545)
 
 [node name="GL_Asset_Ceiling_2x1_Length21" parent="Map/Floor1/Staircase/Ceiling" unique_id=530086784 instance=ExtResource("72_3h2ip")]
 transform = Transform3D(0.5037958, 3.389561e-17, -4.636066e-08, -6.329025e-15, 0.032706544, 6.474531e-08, -2.83524e-08, 3.4516952e-09, 1.3540945, 7.487008, 2.7823849, 5.5455456)
+
+[node name="GL_Panel_Wall_Architrave" parent="Map/Floor1/Staircase" unique_id=753993198 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, -3, 6)
 
 [node name="Rooms" type="Node3D" parent="Map/Floor1" unique_id=1538556769]
 
@@ -6831,877 +6805,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 6.013217, -4)
 
 [node name="Floor0" type="Node3D" parent="Map" unique_id=218126380]
 
-[node name="Mortuary" type="Node3D" parent="Map/Floor0" unique_id=250168076]
-
-[node name="Floor" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=1815959023]
-
-[node name="GL_Panel_Floor_Stone_Edge_01" parent="Map/Floor0/Mortuary/Floor" unique_id=701589753 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_05" parent="Map/Floor0/Mortuary/Floor" unique_id=1215227946 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_06" parent="Map/Floor0/Mortuary/Floor" unique_id=140399102 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_03" parent="Map/Floor0/Mortuary/Floor" unique_id=135388312 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_02" parent="Map/Floor0/Mortuary/Floor" unique_id=1006104631 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_04" parent="Map/Floor0/Mortuary/Floor" unique_id=994615648 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 7)
-
-[node name="GL_Panel_Floor_Stone" parent="Map/Floor0/Mortuary/Floor" unique_id=1097068465 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 9)
-
-[node name="GL_Panel_Floor_Stone2" parent="Map/Floor0/Mortuary/Floor" unique_id=1067187613 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 9)
-
-[node name="GL_Panel_Floor_Stone3" parent="Map/Floor0/Mortuary/Floor" unique_id=1535983191 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 9)
-
-[node name="GL_Panel_Floor_Stone4" parent="Map/Floor0/Mortuary/Floor" unique_id=1592063201 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 9)
-
-[node name="GL_Panel_Floor_Stone59" parent="Map/Floor0/Mortuary/Floor" unique_id=1902320728 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 6)
-
-[node name="GL_Panel_Floor_Stone61" parent="Map/Floor0/Mortuary/Floor" unique_id=232340416 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 6)
-
-[node name="GL_Panel_Floor_Stone60" parent="Map/Floor0/Mortuary/Floor" unique_id=1028786391 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 5)
-
-[node name="GL_Panel_Floor_Stone62" parent="Map/Floor0/Mortuary/Floor" unique_id=1965294624 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 5)
-
-[node name="GL_Panel_Floor_Stone5" parent="Map/Floor0/Mortuary/Floor" unique_id=1311796387 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 9)
-
-[node name="GL_Panel_Floor_Stone6" parent="Map/Floor0/Mortuary/Floor" unique_id=2073706749 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 9)
-
-[node name="GL_Panel_Floor_Stone_Edge_08" parent="Map/Floor0/Mortuary/Floor" unique_id=860722782 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 8)
-
-[node name="GL_Panel_Floor_Stone_Edge_09" parent="Map/Floor0/Mortuary/Floor" unique_id=729644100 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 9)
-
-[node name="GL_Panel_Floor_Stone7" parent="Map/Floor0/Mortuary/Floor" unique_id=1044328656 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 10)
-
-[node name="GL_Panel_Floor_Stone8" parent="Map/Floor0/Mortuary/Floor" unique_id=386474212 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 10)
-
-[node name="GL_Panel_Floor_Stone9" parent="Map/Floor0/Mortuary/Floor" unique_id=668787671 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 10)
-
-[node name="GL_Panel_Floor_Stone10" parent="Map/Floor0/Mortuary/Floor" unique_id=248611104 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 10)
-
-[node name="GL_Panel_Floor_Stone11" parent="Map/Floor0/Mortuary/Floor" unique_id=969197712 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 10)
-
-[node name="GL_Panel_Floor_Stone12" parent="Map/Floor0/Mortuary/Floor" unique_id=555752174 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 10)
-
-[node name="GL_Panel_Floor_Stone13" parent="Map/Floor0/Mortuary/Floor" unique_id=1717793109 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 11)
-
-[node name="GL_Panel_Floor_Stone14" parent="Map/Floor0/Mortuary/Floor" unique_id=823351520 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 11)
-
-[node name="GL_Panel_Floor_Stone15" parent="Map/Floor0/Mortuary/Floor" unique_id=1583277653 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 11)
-
-[node name="GL_Panel_Floor_Stone16" parent="Map/Floor0/Mortuary/Floor" unique_id=1410281192 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 11)
-
-[node name="GL_Panel_Floor_Stone63" parent="Map/Floor0/Mortuary/Floor" unique_id=625123515 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 12)
-
-[node name="GL_Panel_Floor_Stone64" parent="Map/Floor0/Mortuary/Floor" unique_id=421931799 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 12)
-
-[node name="GL_Panel_Floor_Stone17" parent="Map/Floor0/Mortuary/Floor" unique_id=269236600 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 11)
-
-[node name="GL_Panel_Floor_Stone18" parent="Map/Floor0/Mortuary/Floor" unique_id=198488582 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 11)
-
-[node name="GL_Panel_Floor_Stone19" parent="Map/Floor0/Mortuary/Floor" unique_id=1886478944 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 9)
-
-[node name="GL_Panel_Floor_Stone20" parent="Map/Floor0/Mortuary/Floor" unique_id=852477655 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -6, 9)
-
-[node name="GL_Panel_Floor_Stone21" parent="Map/Floor0/Mortuary/Floor" unique_id=1144197815 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -6, 9)
-
-[node name="GL_Panel_Floor_Stone22" parent="Map/Floor0/Mortuary/Floor" unique_id=1457456523 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 9)
-
-[node name="GL_Panel_Floor_Stone23" parent="Map/Floor0/Mortuary/Floor" unique_id=1573049046 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 9)
-
-[node name="GL_Panel_Floor_Stone24" parent="Map/Floor0/Mortuary/Floor" unique_id=756007998 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 9)
-
-[node name="GL_Panel_Floor_Stone25" parent="Map/Floor0/Mortuary/Floor" unique_id=1009798197 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 10)
-
-[node name="GL_Panel_Floor_Stone33" parent="Map/Floor0/Mortuary/Floor" unique_id=1284101087 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 11)
-
-[node name="GL_Panel_Floor_Stone26" parent="Map/Floor0/Mortuary/Floor" unique_id=1777648173 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -6, 10)
-
-[node name="GL_Panel_Floor_Stone27" parent="Map/Floor0/Mortuary/Floor" unique_id=1450948730 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -6, 10)
-
-[node name="GL_Panel_Floor_Stone28" parent="Map/Floor0/Mortuary/Floor" unique_id=1372041821 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 10)
-
-[node name="GL_Panel_Floor_Stone29" parent="Map/Floor0/Mortuary/Floor" unique_id=984942511 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 10)
-
-[node name="GL_Panel_Floor_Stone30" parent="Map/Floor0/Mortuary/Floor" unique_id=124470458 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 10)
-
-[node name="GL_Panel_Floor_Stone34" parent="Map/Floor0/Mortuary/Floor" unique_id=1641761077 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 11)
-
-[node name="GL_Panel_Floor_Stone35" parent="Map/Floor0/Mortuary/Floor" unique_id=938028765 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 11)
-
-[node name="GL_Panel_Floor_Stone36" parent="Map/Floor0/Mortuary/Floor" unique_id=2061602896 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 11)
-
-[node name="GL_Panel_Floor_Stone37" parent="Map/Floor0/Mortuary/Floor" unique_id=333618138 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 12)
-
-[node name="GL_Panel_Floor_Stone38" parent="Map/Floor0/Mortuary/Floor" unique_id=1153870948 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 12)
-
-[node name="GL_Panel_Floor_Stone39" parent="Map/Floor0/Mortuary/Floor" unique_id=1307249407 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 12)
-
-[node name="GL_Panel_Floor_Stone40" parent="Map/Floor0/Mortuary/Floor" unique_id=1310937742 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 12)
-
-[node name="GL_Panel_Floor_Stone49" parent="Map/Floor0/Mortuary/Floor" unique_id=2141633743 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 13)
-
-[node name="GL_Panel_Floor_Stone50" parent="Map/Floor0/Mortuary/Floor" unique_id=969931517 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 13)
-
-[node name="GL_Panel_Floor_Stone51" parent="Map/Floor0/Mortuary/Floor" unique_id=1058828722 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 13)
-
-[node name="GL_Panel_Floor_Stone52" parent="Map/Floor0/Mortuary/Floor" unique_id=455205581 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 13)
-
-[node name="GL_Panel_Floor_Stone53" parent="Map/Floor0/Mortuary/Floor" unique_id=1082262262 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 6)
-
-[node name="GL_Panel_Floor_Stone54" parent="Map/Floor0/Mortuary/Floor" unique_id=1062281984 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 6)
-
-[node name="GL_Panel_Floor_Stone55" parent="Map/Floor0/Mortuary/Floor" unique_id=1347628777 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 6)
-
-[node name="GL_Panel_Floor_Stone56" parent="Map/Floor0/Mortuary/Floor" unique_id=196963583 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 6)
-
-[node name="GL_Panel_Floor_Stone41" parent="Map/Floor0/Mortuary/Floor" unique_id=1777239043 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 7)
-
-[node name="GL_Panel_Floor_Stone42" parent="Map/Floor0/Mortuary/Floor" unique_id=633140083 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 7)
-
-[node name="GL_Panel_Floor_Stone43" parent="Map/Floor0/Mortuary/Floor" unique_id=1847603618 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 7)
-
-[node name="GL_Panel_Floor_Stone44" parent="Map/Floor0/Mortuary/Floor" unique_id=1017684828 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 7)
-
-[node name="GL_Panel_Floor_Stone45" parent="Map/Floor0/Mortuary/Floor" unique_id=1128424459 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 8)
-
-[node name="GL_Panel_Floor_Stone46" parent="Map/Floor0/Mortuary/Floor" unique_id=938822301 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 8)
-
-[node name="GL_Panel_Floor_Stone47" parent="Map/Floor0/Mortuary/Floor" unique_id=297452684 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 8)
-
-[node name="GL_Panel_Floor_Stone48" parent="Map/Floor0/Mortuary/Floor" unique_id=1126285129 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 8)
-
-[node name="GL_Panel_Floor_Stone31" parent="Map/Floor0/Mortuary/Floor" unique_id=911600531 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, -6, 9)
-
-[node name="GL_Panel_Floor_Stone32" parent="Map/Floor0/Mortuary/Floor" unique_id=500592256 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, -6, 10)
-
-[node name="GL_Panel_Floor_Stone57" parent="Map/Floor0/Mortuary/Floor" unique_id=1129399021 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, -6, 9)
-
-[node name="GL_Panel_Floor_Stone58" parent="Map/Floor0/Mortuary/Floor" unique_id=1241229767 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, -6, 10)
-
-[node name="GL_Panel_Floor_Stone_Edge_10" parent="Map/Floor0/Mortuary/Floor" unique_id=913859767 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 9)
-
-[node name="GL_Panel_Floor_Stone_Edge_12" parent="Map/Floor0/Mortuary/Floor" unique_id=283815615 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 10)
-
-[node name="GL_Panel_Floor_Stone_Edge_11" parent="Map/Floor0/Mortuary/Floor" unique_id=1406388535 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 10)
-
-[node name="GL_Panel_Floor_Stone_Corner" parent="Map/Floor0/Mortuary/Floor" unique_id=860637402 instance=ExtResource("64_ly15n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Corner2" parent="Map/Floor0/Mortuary/Floor" unique_id=960889212 instance=ExtResource("64_ly15n")]
-transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 13, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Corner4" parent="Map/Floor0/Mortuary/Floor" unique_id=784348412 instance=ExtResource("64_ly15n")]
-transform = Transform3D(4.371139e-08, 3.821371e-15, -1, 8.742278e-08, -1, 0, -1, -8.742278e-08, -4.371139e-08, 13, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_20" parent="Map/Floor0/Mortuary/Floor" unique_id=1925404324 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_21" parent="Map/Floor0/Mortuary/Floor" unique_id=1716222988 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_22" parent="Map/Floor0/Mortuary/Floor" unique_id=360067922 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_23" parent="Map/Floor0/Mortuary/Floor" unique_id=2133552390 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_24" parent="Map/Floor0/Mortuary/Floor" unique_id=1304159412 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_25" parent="Map/Floor0/Mortuary/Floor" unique_id=1631588075 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 11)
-
-[node name="GL_Panel_Floor_Stone65" parent="Map/Floor0/Mortuary/Floor" unique_id=750538023 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 13)
-
-[node name="GL_Panel_Floor_Stone66" parent="Map/Floor0/Mortuary/Floor" unique_id=608156157 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 13)
-
-[node name="GL_Panel_Floor_Stone67" parent="Map/Floor0/Mortuary/Floor" unique_id=812504577 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 13)
-
-[node name="GL_Panel_Floor_Stone68" parent="Map/Floor0/Mortuary/Floor" unique_id=69043928 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 13)
-
-[node name="GL_Panel_Floor_Stone69" parent="Map/Floor0/Mortuary/Floor" unique_id=619509119 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 13)
-
-[node name="GL_Panel_Floor_Stone70" parent="Map/Floor0/Mortuary/Floor" unique_id=658842614 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 13)
-
-[node name="GL_Panel_Floor_Stone_Edge_26" parent="Map/Floor0/Mortuary/Floor" unique_id=452196306 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 12)
-
-[node name="GL_Panel_Floor_Stone_Edge_27" parent="Map/Floor0/Mortuary/Floor" unique_id=2143196050 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 13)
-
-[node name="GL_Panel_Floor_Stone71" parent="Map/Floor0/Mortuary/Floor" unique_id=163164705 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 14)
-
-[node name="GL_Panel_Floor_Stone72" parent="Map/Floor0/Mortuary/Floor" unique_id=1153904656 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 14)
-
-[node name="GL_Panel_Floor_Stone73" parent="Map/Floor0/Mortuary/Floor" unique_id=218257707 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 14)
-
-[node name="GL_Panel_Floor_Stone74" parent="Map/Floor0/Mortuary/Floor" unique_id=241383809 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 14)
-
-[node name="GL_Panel_Floor_Stone75" parent="Map/Floor0/Mortuary/Floor" unique_id=468775359 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 14)
-
-[node name="GL_Panel_Floor_Stone76" parent="Map/Floor0/Mortuary/Floor" unique_id=1756275503 instance=ExtResource("31_nlrb5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 14)
-
-[node name="GL_Panel_Floor_Stone_Edge_28" parent="Map/Floor0/Mortuary/Floor" unique_id=1355082430 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 13)
-
-[node name="GL_Panel_Floor_Stone_Edge_29" parent="Map/Floor0/Mortuary/Floor" unique_id=1941386497 instance=ExtResource("63_0fnq3")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 14)
-
-[node name="GL_Panel_Floor_Stone_Corner3" parent="Map/Floor0/Mortuary/Floor" unique_id=333535843 instance=ExtResource("64_ly15n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Corner5" parent="Map/Floor0/Mortuary/Floor" unique_id=1266925303 instance=ExtResource("64_ly15n")]
-transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 13, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_30" parent="Map/Floor0/Mortuary/Floor" unique_id=2108266818 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 7, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Edge_31" parent="Map/Floor0/Mortuary/Floor" unique_id=503020045 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 6, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Edge_32" parent="Map/Floor0/Mortuary/Floor" unique_id=1325191112 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 10, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Edge_33" parent="Map/Floor0/Mortuary/Floor" unique_id=694827018 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 11, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Edge_34" parent="Map/Floor0/Mortuary/Floor" unique_id=222785991 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 8, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Edge_35" parent="Map/Floor0/Mortuary/Floor" unique_id=1751917041 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 9, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Corner6" parent="Map/Floor0/Mortuary/Floor" unique_id=1907169980 instance=ExtResource("64_ly15n")]
-transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 5, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Corner7" parent="Map/Floor0/Mortuary/Floor" unique_id=148892549 instance=ExtResource("64_ly15n")]
-transform = Transform3D(-1, -8.742278e-08, 0, -8.742278e-08, 1, -8.742278e-08, 7.642742e-15, -8.742278e-08, -1, 13, -6, 15)
-
-[node name="GL_Panel_Floor_Stone_Edge_07" parent="Map/Floor0/Mortuary/Floor" unique_id=1264398225 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_13" parent="Map/Floor0/Mortuary/Floor" unique_id=1693548839 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_14" parent="Map/Floor0/Mortuary/Floor" unique_id=1511120776 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 16, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_15" parent="Map/Floor0/Mortuary/Floor" unique_id=343368522 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 15, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_16" parent="Map/Floor0/Mortuary/Floor" unique_id=269823805 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_17" parent="Map/Floor0/Mortuary/Floor" unique_id=1201027277 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22, -6, 11)
-
-[node name="GL_Panel_Floor_Stone_Edge_18" parent="Map/Floor0/Mortuary/Floor" unique_id=1995629384 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 22, -6, 7)
-
-[node name="GL_Panel_Floor_Stone_Edge_19" parent="Map/Floor0/Mortuary/Floor" unique_id=1353116593 instance=ExtResource("55_3h2ip")]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 21, -6, 7)
-
-[node name="Walls" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=527166166]
-
-[node name="GL_Panel_Portcullis_Base" parent="Map/Floor0/Mortuary/Walls" unique_id=292082694 instance=ExtResource("65_h2prj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -5.5, 6.5)
-
-[node name="GL_Panel_Portcullis_Base2" parent="Map/Floor0/Mortuary/Walls" unique_id=2034628717 instance=ExtResource("65_h2prj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -5.5, 6.5)
-
-[node name="GL_Panel_Portcullis" parent="Map/Floor0/Mortuary/Walls" unique_id=2097840262 instance=ExtResource("66_jt3ta")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -5.5, 6.5)
-
-[node name="GL_Panel_Portcullis2" parent="Map/Floor0/Mortuary/Walls" unique_id=236718580 instance=ExtResource("66_jt3ta")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -5.5, 6.5)
-
-[node name="GL_Panel_Portcullis3" parent="Map/Floor0/Mortuary/Walls" unique_id=1693854685 instance=ExtResource("66_jt3ta")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -4.5, 6.5)
-
-[node name="GL_Panel_Portcullis4" parent="Map/Floor0/Mortuary/Walls" unique_id=1196587208 instance=ExtResource("66_jt3ta")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -4.5, 6.5)
-
-[node name="GL_Panel_Portcullis5" parent="Map/Floor0/Mortuary/Walls" unique_id=1577391690 instance=ExtResource("66_jt3ta")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -3.5, 6.5)
-
-[node name="GL_Panel_Portcullis6" parent="Map/Floor0/Mortuary/Walls" unique_id=1217842514 instance=ExtResource("66_jt3ta")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -3.5, 6.5)
-
-[node name="GL_Panel_Wall_Architrave" parent="Map/Floor0/Mortuary/Walls" unique_id=641234363 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column" parent="Map/Floor0/Mortuary/Walls" unique_id=714755540 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -6, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column4" parent="Map/Floor0/Mortuary/Walls" unique_id=1219482601 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, -6, 7)
-
-[node name="GL_Panel_Wall_Architrave2" parent="Map/Floor0/Mortuary/Walls" unique_id=1336235163 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7, -6, 7)
-
-[node name="GL_Panel_Wall_Architrave3" parent="Map/Floor0/Mortuary/Walls" unique_id=669497818 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7, -3, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column3" parent="Map/Floor0/Mortuary/Walls" unique_id=1863762975 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column6" parent="Map/Floor0/Mortuary/Walls" unique_id=243181145 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -3, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column5" parent="Map/Floor0/Mortuary/Walls" unique_id=1282773150 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column8" parent="Map/Floor0/Mortuary/Walls" unique_id=661095120 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, -6, 8)
-
-[node name="GL_Panel_Wall_Architrave_Column11" parent="Map/Floor0/Mortuary/Walls" unique_id=1699217452 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13, -6, 10)
-
-[node name="GL_Panel_Wall_Architrave_Column9" parent="Map/Floor0/Mortuary/Walls" unique_id=1946500969 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, -3.0282483, 8)
-
-[node name="GL_Panel_Wall_Architrave_Column13" parent="Map/Floor0/Mortuary/Walls" unique_id=1581845296 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13, -3.0282483, 10)
-
-[node name="GL_Panel_Wall_Architrave_Column14" parent="Map/Floor0/Mortuary/Walls" unique_id=1383691417 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -6, 8)
-
-[node name="GL_Panel_Wall_Architrave_Column15" parent="Map/Floor0/Mortuary/Walls" unique_id=1290442760 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, -6, 10)
-
-[node name="GL_Panel_Wall_Mid" parent="Map/Floor0/Mortuary/Walls" unique_id=875048172 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -5, 7)
-
-[node name="GL_Panel_Wall_Mid2" parent="Map/Floor0/Mortuary/Walls" unique_id=705042284 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -4, 7)
-
-[node name="GL_Panel_Wall_Architrave4" parent="Map/Floor0/Mortuary/Walls" unique_id=1242371018 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -3, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column7" parent="Map/Floor0/Mortuary/Walls" unique_id=2012431045 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -3, 7)
-
-[node name="GL_Panel_Wall_Architrave14" parent="Map/Floor0/Mortuary/Walls" unique_id=347633325 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7, -3, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column20" parent="Map/Floor0/Mortuary/Walls" unique_id=1910543952 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -3, 11)
-
-[node name="GL_Panel_Wall_Architrave16" parent="Map/Floor0/Mortuary/Walls" unique_id=1756982090 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -3, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column22" parent="Map/Floor0/Mortuary/Walls" unique_id=1624537416 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -3, 11)
-
-[node name="GL_Panel_Wall_Mid4" parent="Map/Floor0/Mortuary/Walls" unique_id=1864509435 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -5, 7)
-
-[node name="GL_Panel_Wall_Mid5" parent="Map/Floor0/Mortuary/Walls" unique_id=349316046 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -4, 7)
-
-[node name="GL_Panel_Wall_Architrave6" parent="Map/Floor0/Mortuary/Walls" unique_id=1506601355 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column16" parent="Map/Floor0/Mortuary/Walls" unique_id=917243457 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -6, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column17" parent="Map/Floor0/Mortuary/Walls" unique_id=2114842832 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, -6, 11)
-
-[node name="GL_Panel_Wall_Architrave8" parent="Map/Floor0/Mortuary/Walls" unique_id=441424376 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7, -6, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column18" parent="Map/Floor0/Mortuary/Walls" unique_id=658574486 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column19" parent="Map/Floor0/Mortuary/Walls" unique_id=371016288 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 11)
-
-[node name="GL_Panel_Wall_Mid11" parent="Map/Floor0/Mortuary/Walls" unique_id=29144446 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -5, 11)
-
-[node name="GL_Panel_Wall_Mid12" parent="Map/Floor0/Mortuary/Walls" unique_id=1520076267 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -4, 11)
-
-[node name="GL_Panel_Wall_Mid18" parent="Map/Floor0/Mortuary/Walls" unique_id=168812460 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -5, 11)
-
-[node name="GL_Panel_Wall_Mid19" parent="Map/Floor0/Mortuary/Walls" unique_id=1979113137 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -4, 11)
-
-[node name="GL_Asset_Corridor_Alcove_2x2_EndOpening" parent="Map/Floor0/Mortuary/Walls" unique_id=948624326 instance=ExtResource("67_oipq4")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13, -6.01, 8)
-
-[node name="GL_Asset_Corridor_Alcove_2x2_EndOpening2" parent="Map/Floor0/Mortuary/Walls" unique_id=92767410 instance=ExtResource("67_oipq4")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -6, 10)
-
-[node name="GL_Asset_Door" parent="Map/Floor0/Mortuary/Walls" unique_id=1821343503 instance=ExtResource("68_teqp1")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13.772879, -6, 8)
-
-[node name="GL_Asset_Door2" parent="Map/Floor0/Mortuary/Walls" unique_id=1025281258 instance=ExtResource("68_teqp1")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 14.227237, -6.02, 10)
-
-[node name="GL_Panel_Wall_Architrave_Column2" parent="Map/Floor0/Mortuary/Walls" unique_id=1000211890 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -6, 11)
-
-[node name="GL_Panel_Wall_Architrave5" parent="Map/Floor0/Mortuary/Walls" unique_id=902403197 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -6, 11)
-
-[node name="GL_Panel_Wall_Mid_Column3" parent="Map/Floor0/Mortuary/Walls" unique_id=1051455999 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column4" parent="Map/Floor0/Mortuary/Walls" unique_id=366618623 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -4, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column21" parent="Map/Floor0/Mortuary/Walls" unique_id=2071092670 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -6, 11)
-
-[node name="GL_Panel_Wall_Mid_Column7" parent="Map/Floor0/Mortuary/Walls" unique_id=192832310 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column8" parent="Map/Floor0/Mortuary/Walls" unique_id=48486508 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -4, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column23" parent="Map/Floor0/Mortuary/Walls" unique_id=1015002698 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 17, -6, 13)
-
-[node name="GL_Panel_Wall_Mid_Column11" parent="Map/Floor0/Mortuary/Walls" unique_id=2105786883 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 17, -5, 13)
-
-[node name="GL_Panel_Wall_Mid_Column12" parent="Map/Floor0/Mortuary/Walls" unique_id=336517472 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 17, -4, 13)
-
-[node name="GL_Panel_Wall_Architrave_Column25" parent="Map/Floor0/Mortuary/Walls" unique_id=1510941471 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -6, 11)
-
-[node name="GL_Panel_Wall_Mid_Column23" parent="Map/Floor0/Mortuary/Walls" unique_id=1209585259 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column24" parent="Map/Floor0/Mortuary/Walls" unique_id=476989101 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -4, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column52" parent="Map/Floor0/Mortuary/Walls" unique_id=1084150244 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.98, -6, 10.875695)
-
-[node name="GL_Panel_Wall_Mid_Column70" parent="Map/Floor0/Mortuary/Walls" unique_id=764144006 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.98, -5, 10.875695)
-
-[node name="GL_Panel_Wall_Mid_Column71" parent="Map/Floor0/Mortuary/Walls" unique_id=1906194108 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.98, -4, 10.875695)
-
-[node name="GL_Panel_Wall_Architrave_Column27" parent="Map/Floor0/Mortuary/Walls" unique_id=593253023 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 21, -6, 13)
-
-[node name="GL_Panel_Wall_Mid_Column27" parent="Map/Floor0/Mortuary/Walls" unique_id=1181662550 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 21, -5, 13)
-
-[node name="GL_Panel_Wall_Mid_Column28" parent="Map/Floor0/Mortuary/Walls" unique_id=1702825629 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 21, -4, 13)
-
-[node name="GL_Panel_Wall_Architrave_Column29" parent="Map/Floor0/Mortuary/Walls" unique_id=1333234986 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, 17, -6, 13)
-
-[node name="GL_Panel_Wall_Mid_Column15" parent="Map/Floor0/Mortuary/Walls" unique_id=386822083 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, 17, -5, 13)
-
-[node name="GL_Panel_Wall_Mid_Column16" parent="Map/Floor0/Mortuary/Walls" unique_id=1042936882 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, 17, -4, 13)
-
-[node name="GL_Panel_Wall_Architrave_Column31" parent="Map/Floor0/Mortuary/Walls" unique_id=2012016010 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -6, 13)
-
-[node name="GL_Panel_Wall_Mid_Column19" parent="Map/Floor0/Mortuary/Walls" unique_id=971334210 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -5, 13)
-
-[node name="GL_Panel_Wall_Mid_Column20" parent="Map/Floor0/Mortuary/Walls" unique_id=45574560 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -4, 13)
-
-[node name="GL_Panel_Wall_Mid9" parent="Map/Floor0/Mortuary/Walls" unique_id=1726257104 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -5, 11)
-
-[node name="GL_Panel_Wall_Mid10" parent="Map/Floor0/Mortuary/Walls" unique_id=632334582 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -4, 11)
-
-[node name="GL_Panel_Wall_Architrave_Column33" parent="Map/Floor0/Mortuary/Walls" unique_id=2116006878 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -6, 11)
-
-[node name="GL_Panel_Wall_Architrave7" parent="Map/Floor0/Mortuary/Walls" unique_id=2095706001 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -6, 11)
-
-[node name="GL_Panel_Wall_Mid_Column31" parent="Map/Floor0/Mortuary/Walls" unique_id=1314701852 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -5, 11)
-
-[node name="GL_Panel_Wall_Mid_Column32" parent="Map/Floor0/Mortuary/Walls" unique_id=883398350 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -4, 11)
-
-[node name="GL_Panel_Wall_Mid15" parent="Map/Floor0/Mortuary/Walls" unique_id=2116898822 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -5, 11)
-
-[node name="GL_Panel_Wall_Mid16" parent="Map/Floor0/Mortuary/Walls" unique_id=1978193852 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -4, 11)
-
-[node name="GL_Panel_Wall_Architrave9" parent="Map/Floor0/Mortuary/Walls" unique_id=644147925 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 13)
-
-[node name="GL_Panel_Wall_Architrave10" parent="Map/Floor0/Mortuary/Walls" unique_id=503767696 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -3, 13)
-
-[node name="GL_Panel_Wall_Mid13" parent="Map/Floor0/Mortuary/Walls" unique_id=1860930006 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -5, 13)
-
-[node name="GL_Panel_Wall_Mid14" parent="Map/Floor0/Mortuary/Walls" unique_id=1714896864 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -4, 13)
-
-[node name="GL_Panel_Wall_Architrave11" parent="Map/Floor0/Mortuary/Walls" unique_id=1099544079 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 13)
-
-[node name="GL_Panel_Wall_Architrave12" parent="Map/Floor0/Mortuary/Walls" unique_id=671378733 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -3, 13)
-
-[node name="GL_Panel_Wall_Architrave25" parent="Map/Floor0/Mortuary/Walls" unique_id=2064281974 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23, -3, 9)
-
-[node name="GL_Panel_Wall_Architrave26" parent="Map/Floor0/Mortuary/Walls" unique_id=1832575709 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23, -3, 10)
-
-[node name="GL_Panel_Wall_Mid21" parent="Map/Floor0/Mortuary/Walls" unique_id=216614463 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -5, 13)
-
-[node name="GL_Panel_Wall_Mid22" parent="Map/Floor0/Mortuary/Walls" unique_id=678517689 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -4, 13)
-
-[node name="GL_Panel_Wall_Architrave_Column35" parent="Map/Floor0/Mortuary/Walls" unique_id=1057890753 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -6, 7)
-
-[node name="GL_Panel_Wall_Architrave13" parent="Map/Floor0/Mortuary/Walls" unique_id=1789046956 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -6, 6.9999995)
-
-[node name="GL_Panel_Wall_Mid_Column35" parent="Map/Floor0/Mortuary/Walls" unique_id=290018943 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -5, 7)
-
-[node name="GL_Panel_Wall_Mid_Column36" parent="Map/Floor0/Mortuary/Walls" unique_id=364690226 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -4, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column37" parent="Map/Floor0/Mortuary/Walls" unique_id=3794371 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 21, -6, 7)
-
-[node name="GL_Panel_Wall_Mid_Column39" parent="Map/Floor0/Mortuary/Walls" unique_id=917874115 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 21, -5, 7)
-
-[node name="GL_Panel_Wall_Mid_Column40" parent="Map/Floor0/Mortuary/Walls" unique_id=1074547863 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 21, -4, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column51" parent="Map/Floor0/Mortuary/Walls" unique_id=1834495722 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 22.98, -6, 7.109486)
-
-[node name="GL_Panel_Wall_Mid_Column67" parent="Map/Floor0/Mortuary/Walls" unique_id=631165826 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 22.98, -5, 7.109486)
-
-[node name="GL_Panel_Wall_Mid_Column68" parent="Map/Floor0/Mortuary/Walls" unique_id=791574545 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 22.98, -4, 7.109486)
-
-[node name="GL_Panel_Wall_Architrave_Column39" parent="Map/Floor0/Mortuary/Walls" unique_id=1062051503 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -6, 5)
-
-[node name="GL_Panel_Wall_Mid_Column43" parent="Map/Floor0/Mortuary/Walls" unique_id=926563783 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -5, 5)
-
-[node name="GL_Panel_Wall_Mid_Column44" parent="Map/Floor0/Mortuary/Walls" unique_id=1215682624 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -4, 5)
-
-[node name="GL_Panel_Wall_Architrave_Column41" parent="Map/Floor0/Mortuary/Walls" unique_id=1267970497 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 17, -6, 7)
-
-[node name="GL_Panel_Wall_Mid_Column47" parent="Map/Floor0/Mortuary/Walls" unique_id=1545161912 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 17, -5, 7)
-
-[node name="GL_Panel_Wall_Mid_Column48" parent="Map/Floor0/Mortuary/Walls" unique_id=2116671560 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 17, -4, 7)
-
-[node name="GL_Panel_Wall_Architrave_Column43" parent="Map/Floor0/Mortuary/Walls" unique_id=79775937 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -6, 5)
-
-[node name="GL_Panel_Wall_Mid_Column51" parent="Map/Floor0/Mortuary/Walls" unique_id=1412394434 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -5, 5)
-
-[node name="GL_Panel_Wall_Mid_Column52" parent="Map/Floor0/Mortuary/Walls" unique_id=1550815024 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -4, 5)
-
-[node name="GL_Panel_Wall_Architrave_Column45" parent="Map/Floor0/Mortuary/Walls" unique_id=745108552 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -6, 5)
-
-[node name="GL_Panel_Wall_Mid_Column55" parent="Map/Floor0/Mortuary/Walls" unique_id=525012887 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -5, 5)
-
-[node name="GL_Panel_Wall_Mid_Column56" parent="Map/Floor0/Mortuary/Walls" unique_id=1766909191 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -4, 5)
-
-[node name="GL_Panel_Wall_Architrave_Column47" parent="Map/Floor0/Mortuary/Walls" unique_id=39688318 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 17, -6, 5)
-
-[node name="GL_Panel_Wall_Mid_Column59" parent="Map/Floor0/Mortuary/Walls" unique_id=2147127096 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 17, -5, 5)
-
-[node name="GL_Panel_Wall_Mid_Column60" parent="Map/Floor0/Mortuary/Walls" unique_id=1600866500 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 17, -4, 5)
-
-[node name="GL_Panel_Wall_Mid25" parent="Map/Floor0/Mortuary/Walls" unique_id=1686674475 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -5, 6.9999995)
-
-[node name="GL_Panel_Wall_Mid26" parent="Map/Floor0/Mortuary/Walls" unique_id=658664660 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -4, 6.9999995)
-
-[node name="GL_Panel_Wall_Architrave21" parent="Map/Floor0/Mortuary/Walls" unique_id=1753873477 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -6, 6.702799)
-
-[node name="GL_Panel_Wall_Mid41" parent="Map/Floor0/Mortuary/Walls" unique_id=1401287051 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -5, 6.702799)
-
-[node name="GL_Panel_Wall_Mid42" parent="Map/Floor0/Mortuary/Walls" unique_id=2112464506 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -4, 6.702799)
-
-[node name="GL_Panel_Wall_Architrave22" parent="Map/Floor0/Mortuary/Walls" unique_id=663568680 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -6, 10.315456)
-
-[node name="GL_Panel_Wall_Mid50" parent="Map/Floor0/Mortuary/Walls" unique_id=1387937266 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -5, 10.315456)
-
-[node name="GL_Panel_Wall_Architrave_Column49" parent="Map/Floor0/Mortuary/Walls" unique_id=434684457 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 17, -6, 7)
-
-[node name="GL_Panel_Wall_Mid51" parent="Map/Floor0/Mortuary/Walls" unique_id=1699302637 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -4, 10.315456)
-
-[node name="GL_Panel_Wall_Architrave15" parent="Map/Floor0/Mortuary/Walls" unique_id=712280476 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 15, -6, 7)
-
-[node name="GL_Panel_Wall_Mid_Column63" parent="Map/Floor0/Mortuary/Walls" unique_id=2028711190 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 17, -5, 7)
-
-[node name="GL_Panel_Wall_Mid_Column64" parent="Map/Floor0/Mortuary/Walls" unique_id=1004472604 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 17, -4, 7)
-
-[node name="GL_Panel_Wall_Mid29" parent="Map/Floor0/Mortuary/Walls" unique_id=1477686205 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 15, -5, 7)
-
-[node name="GL_Panel_Wall_Mid30" parent="Map/Floor0/Mortuary/Walls" unique_id=1702707571 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 15, -4, 7)
-
-[node name="GL_Panel_Wall_Architrave17" parent="Map/Floor0/Mortuary/Walls" unique_id=19462119 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, -6, 5)
-
-[node name="GL_Panel_Wall_Mid33" parent="Map/Floor0/Mortuary/Walls" unique_id=1755649649 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, -5, 5)
-
-[node name="GL_Panel_Wall_Mid34" parent="Map/Floor0/Mortuary/Walls" unique_id=1663672558 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, -4, 5)
-
-[node name="GL_Panel_Wall_Architrave19" parent="Map/Floor0/Mortuary/Walls" unique_id=1784218109 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19, -6, 5)
-
-[node name="GL_Panel_Wall_Mid37" parent="Map/Floor0/Mortuary/Walls" unique_id=911806502 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19, -5, 5)
-
-[node name="GL_Panel_Wall_Architrave23" parent="Map/Floor0/Mortuary/Walls" unique_id=1751948409 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-8.940697e-08, 0, 1, 0, 1, 0, -1, 0, -8.940697e-08, 15.01, -3, 9)
-
-[node name="GL_Panel_Wall_Mid38" parent="Map/Floor0/Mortuary/Walls" unique_id=1011848319 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19, -4, 5)
-
-[node name="GL_Asset_Gable_Arch_4x3" parent="Map/Floor0/Mortuary/Walls" unique_id=1362545601 instance=ExtResource("71_010k3")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23, -3, 11)
-
-[node name="GL_Asset_Gable_Arch_4x4" parent="Map/Floor0/Mortuary/Walls" unique_id=1050182704 instance=ExtResource("71_010k3")]
-transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, 21, -3, 13)
-
-[node name="GL_Panel_Wall_Architrave18" parent="Map/Floor0/Mortuary/Walls" unique_id=1868571112 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -3, 5)
-
-[node name="GL_Panel_Wall_Architrave20" parent="Map/Floor0/Mortuary/Walls" unique_id=1362116863 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -3, 5)
-
-[node name="GL_Asset_Gable_Arch_4x5" parent="Map/Floor0/Mortuary/Walls" unique_id=1941318521 instance=ExtResource("71_010k3")]
-transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, 21, -3, 5)
-
-[node name="GL_Panel_Wall_Architrave24" parent="Map/Floor0/Mortuary/Walls" unique_id=1242676379 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-8.940697e-08, 0, 1, 0, 1, 0, -1, 0, -8.940697e-08, 15.01, -3, 10)
-
-[node name="GL_Asset_Corridor_Alcove_2x3_EndOpening" parent="Map/Floor0/Mortuary/Walls" unique_id=863632198 instance=ExtResource("22_adjyi")]
-transform = Transform3D(-6.664475e-08, 0, -1, 0, 1, 0, 1.5246542, 0, -4.371139e-08, 23.01, -6, 7.505)
-
-[node name="Ceiling" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=1311636905]
-
-[node name="GL_Asset_Ceiling_4x4_Cross" parent="Map/Floor0/Mortuary/Ceiling" unique_id=783851169 instance=ExtResource("71_teqp1")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 19, -3, 11)
-
-[node name="GL_Asset_Gable_Arch_4x2" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1909517117 instance=ExtResource("71_010k3")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.01, -3, 11)
-
-[node name="GL_Asset_Ceiling_4x1_End" parent="Map/Floor0/Mortuary/Ceiling" unique_id=473180890 instance=ExtResource("55_docp2")]
-transform = Transform3D(-4.371139e-08, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, 3.821371e-15, 4.371139e-08, 15, -3, 11)
-
-[node name="GL_Asset_Ceiling_4x1_Length" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1564801584 instance=ExtResource("56_3ln10")]
-transform = Transform3D(-4.371139e-08, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 3.821371e-15, 4.371139e-08, 17, -3, 7)
-
-[node name="GL_Asset_Ceiling_4x1_End2" parent="Map/Floor0/Mortuary/Ceiling" unique_id=524092047 instance=ExtResource("55_docp2")]
-transform = Transform3D(-4.371139e-08, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 3.821371e-15, 4.371139e-08, 23, -3, 7)
-
-[node name="GL_Asset_Ceiling_4x1_Length2" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1583144148 instance=ExtResource("56_3ln10")]
-transform = Transform3D(1.3113416e-07, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, -1.1464113e-14, -1.3113416e-07, 21, -3, 11)
-
-[node name="GL_Asset_Ceiling_4x1_End3" parent="Map/Floor0/Mortuary/Ceiling" unique_id=2134308350 instance=ExtResource("55_docp2")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 21, -3, 13)
-
-[node name="GL_Asset_Ceiling_4x1_Length3" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1994262474 instance=ExtResource("56_3ln10")]
-transform = Transform3D(-1, 7.642743e-15, 8.742277e-08, 0, -1, 8.742278e-08, 8.742277e-08, 8.742278e-08, 1, 17, -3, 11)
-
-[node name="GL_Asset_Ceiling_4x1_End4" parent="Map/Floor0/Mortuary/Ceiling" unique_id=833053186 instance=ExtResource("55_docp2")]
-transform = Transform3D(-1, -7.642742e-15, -8.742278e-08, 0, -1, 8.742278e-08, -8.742278e-08, 8.742278e-08, 1, 17, -3, 5)
-
-[node name="GL_Asset_Ceiling_4x1_Length4" parent="Map/Floor0/Mortuary/Ceiling" unique_id=30612341 instance=ExtResource("56_3ln10")]
-transform = Transform3D(1, -8.4703295e-22, 7.1054274e-15, 0, -1, 8.742278e-08, 7.1054274e-15, -8.742278e-08, -1, 21, -3, 7)
-
-[node name="Props" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=1727400692]
-
-[node name="table1" parent="Map/Floor0/Mortuary/Props" unique_id=486665479 instance=ExtResource("73_ot7pd")]
-transform = Transform3D(0.8651087, 0, 0.50158435, 0, 1, 0, -0.50158435, 0, 0.8651087, 17.755976, -5.9933395, 5.678329)
-
-[node name="bucket1" parent="Map/Floor0/Mortuary/Props" unique_id=1495578236 instance=ExtResource("74_5mipf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.714302, -5.992714, 6.0762773)
-
-[node name="bucket2" parent="Map/Floor0/Mortuary/Props" unique_id=1983379811 instance=ExtResource("74_5mipf")]
-transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 19.591255, -5.992714, 12.467391)
-
-[node name="crate1" parent="Map/Floor0/Mortuary/Props" unique_id=1831270523 instance=ExtResource("75_knxri")]
-transform = Transform3D(0.9731537, 0, 0.23015627, 0, 1, 0, -0.23015627, 0, 0.9731537, 17.521992, -5.9565496, 12.337875)
-
-[node name="crate2" parent="Map/Floor0/Mortuary/Props" unique_id=57646809 instance=ExtResource("75_knxri")]
-transform = Transform3D(0.9999081, 0, -0.013558656, 0, 1, 0, 0.013558656, 0, 0.9999081, 18.258226, -5.9565496, 11.994818)
-
-[node name="crate4" parent="Map/Floor0/Mortuary/Props" unique_id=504941900 instance=ExtResource("75_knxri")]
-transform = Transform3D(0.9729281, 0, 0.23110822, 0, 1, 0, -0.23110822, 0, 0.9729281, 17.785742, -5.354391, 11.994818)
-
-[node name="crate3" parent="Map/Floor0/Mortuary/Props" unique_id=1822668340 instance=ExtResource("75_knxri")]
-transform = Transform3D(0.9104388, 0, 0.413644, 0, 1, 0, -0.413644, 0, 0.9104388, 17.48473, -5.9565496, 11.4854)
-
-[node name="table2" parent="Map/Floor0/Mortuary/Props" unique_id=587937059 instance=ExtResource("73_ot7pd")]
-transform = Transform3D(0.08776436, 0, 0.99614125, 0, 1, 0, -0.99614125, 0, 0.08776436, 20.419031, -6.014, 12.156644)
-
-[node name="candlestick1" parent="Map/Floor0/Mortuary/Props" unique_id=1579125303 instance=ExtResource("39_3f3cw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.528988, -5.226513, 11.799986)
-
-[node name="candlestick3" parent="Map/Floor0/Mortuary/Props" unique_id=1460991912 instance=ExtResource("39_3f3cw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.47583, -5.363274, 11.703044)
-
-[node name="candlestick2" parent="Map/Floor0/Mortuary/Props" unique_id=513926958 instance=ExtResource("39_3f3cw")]
-transform = Transform3D(1, 0, 0, 0, 1.5, 0, 0, 0, 1, 20.62315, -5.226513, 11.963765)
-
-[node name="GL_Prop_Bowl_Clay" parent="Map/Floor0/Mortuary/Props" unique_id=522289897 instance=ExtResource("76_ddpxj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.562326, -5.3451233, 11.411379)
-
-[node name="wardrobe1" parent="Map/Floor0/Mortuary/Props" unique_id=686852645 instance=ExtResource("63_ws7sy")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20.681763, -6.00847, 6.0109034)
-
-[node name="candlestick4" parent="Map/Floor0/Mortuary/Props" unique_id=891157737 instance=ExtResource("39_3f3cw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.032476, -5.210571, 5.4153843)
-
-[node name="GL_Prop_Chandelier_LP" parent="Map/Floor0/Mortuary/Props" unique_id=176127878 instance=ExtResource("29_3ln10")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.977566, -0.43937278, 8.977451)
-
-[node name="stretcher_bloody" parent="Map/Floor0/Mortuary/Props" unique_id=1026644085 instance=ExtResource("82_w6bfi")]
-transform = Transform3D(-4.8376283e-08, 0, 1.4487762, 0, 1, 0, -1.1067203, 0, -6.332802e-08, 17.246433, -5.996854, 6.5269527)
-
-[node name="shelf_jars2" parent="Map/Floor0/Mortuary/Props" unique_id=968753615 instance=ExtResource("83_5shuy")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.274357, -5.8870354, 5.376042)
-
 [node name="Corridor" type="Node3D" parent="Map/Floor0" unique_id=643498339]
 
 [node name="Floor" type="Node3D" parent="Map/Floor0/Corridor" unique_id=286188063]
@@ -7875,6 +6978,12 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 38, 
 transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 37, -6, 7)
 
 [node name="Walls" type="Node3D" parent="Map/Floor0/Corridor" unique_id=1835016396]
+
+[node name="GL_Asset_Gable_Arch_4x5" parent="Map/Floor0/Corridor/Walls" unique_id=1362545601 instance=ExtResource("71_010k3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13, -3, 11)
+
+[node name="GL_Asset_Gable_Arch_4x3" parent="Map/Floor0/Corridor/Walls" unique_id=1910712955 instance=ExtResource("71_010k3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13, -3, 7)
 
 [node name="GL_Panel_Portcullis7" parent="Map/Floor0/Corridor/Walls" unique_id=338458544 instance=ExtResource("66_jt3ta")]
 transform = Transform3D(2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, 2.9802322e-08, 23.5, -5.5, 7.27456)
@@ -8137,6 +7246,285 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 38, 
 [node name="GL_Panel_Wall_Mid8" parent="Map/Floor0/Corridor/Walls" unique_id=566615125 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 38, -4, 10)
 
+[node name="GL_Asset_Corridor_Alcove_2x3_EndOpening3" parent="Map/Floor0/Corridor/Walls" unique_id=832113599 instance=ExtResource("22_adjyi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 7.01)
+
+[node name="GL_Panel_Wall_Mid_Column33" parent="Map/Floor0/Corridor/Walls" unique_id=1542112559 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column34" parent="Map/Floor0/Corridor/Walls" unique_id=832934114 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column35" parent="Map/Floor0/Corridor/Walls" unique_id=702804175 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -4, 7)
+
+[node name="GL_Panel_Wall_Mid_Column36" parent="Map/Floor0/Corridor/Walls" unique_id=923266110 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column37" parent="Map/Floor0/Corridor/Walls" unique_id=979444292 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -4, 7)
+
+[node name="GL_Panel_Wall_Mid_Column38" parent="Map/Floor0/Corridor/Walls" unique_id=607056482 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 5, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column39" parent="Map/Floor0/Corridor/Walls" unique_id=180754694 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 5, -4, 11)
+
+[node name="GL_Panel_Wall_Mid_Column40" parent="Map/Floor0/Corridor/Walls" unique_id=1424054918 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column41" parent="Map/Floor0/Corridor/Walls" unique_id=1859932542 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, -5, 8)
+
+[node name="GL_Panel_Wall_Mid_Column42" parent="Map/Floor0/Corridor/Walls" unique_id=1625936309 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13, -5, 10)
+
+[node name="GL_Panel_Wall_Mid_Column43" parent="Map/Floor0/Corridor/Walls" unique_id=1362965396 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13, -4, 10)
+
+[node name="GL_Panel_Wall_Mid_Column44" parent="Map/Floor0/Corridor/Walls" unique_id=235679564 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -4, 7)
+
+[node name="GL_Panel_Wall_Mid_Column45" parent="Map/Floor0/Corridor/Walls" unique_id=1396000512 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, -4, 8)
+
+[node name="GL_Panel_Wall_Mid_Column46" parent="Map/Floor0/Corridor/Walls" unique_id=1280105729 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -4, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column" parent="Map/Floor0/Corridor/Walls" unique_id=451730772 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -3, 7)
+
+[node name="GL_Panel_Wall_Mid_Column47" parent="Map/Floor0/Corridor/Walls" unique_id=1509006957 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column48" parent="Map/Floor0/Corridor/Walls" unique_id=1593138903 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -4, 7)
+
+[node name="GL_Panel_Wall_Mid_Column49" parent="Map/Floor0/Corridor/Walls" unique_id=2062666641 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column50" parent="Map/Floor0/Corridor/Walls" unique_id=32115086 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column51" parent="Map/Floor0/Corridor/Walls" unique_id=305827762 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -4, 11)
+
+[node name="GL_Panel_Wall_Mid_Column52" parent="Map/Floor0/Corridor/Walls" unique_id=1479610135 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column53" parent="Map/Floor0/Corridor/Walls" unique_id=538448965 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -4, 11)
+
+[node name="GL_Panel_Wall_Mid_Column54" parent="Map/Floor0/Corridor/Walls" unique_id=1130452341 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -4, 11)
+
+[node name="GL_Panel_Wall_Mid_Column55" parent="Map/Floor0/Corridor/Walls" unique_id=76048643 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column56" parent="Map/Floor0/Corridor/Walls" unique_id=1396879289 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -4, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column3" parent="Map/Floor0/Corridor/Walls" unique_id=2035267521 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -3, 7)
+
+[node name="GL_Panel_Wall_Architrave6" parent="Map/Floor0/Corridor/Walls" unique_id=641234363 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column17" parent="Map/Floor0/Corridor/Walls" unique_id=714755540 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column19" parent="Map/Floor0/Corridor/Walls" unique_id=1219482601 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave7" parent="Map/Floor0/Corridor/Walls" unique_id=1336235163 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column9" parent="Map/Floor0/Corridor/Walls" unique_id=620534983 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 10, -3, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column27" parent="Map/Floor0/Corridor/Walls" unique_id=1863762975 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column29" parent="Map/Floor0/Corridor/Walls" unique_id=1282773150 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column30" parent="Map/Floor0/Corridor/Walls" unique_id=661095120 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, -6, 8)
+
+[node name="GL_Panel_Wall_Architrave_Column31" parent="Map/Floor0/Corridor/Walls" unique_id=1699217452 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13, -6, 10)
+
+[node name="GL_Panel_Wall_Mid9" parent="Map/Floor0/Corridor/Walls" unique_id=875048172 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -5, 7)
+
+[node name="GL_Panel_Wall_Mid10" parent="Map/Floor0/Corridor/Walls" unique_id=705042284 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -4, 7)
+
+[node name="GL_Panel_Wall_Architrave27" parent="Map/Floor0/Corridor/Walls" unique_id=1651759389 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -6, 9)
+
+[node name="GL_Panel_Wall_Architrave28" parent="Map/Floor0/Corridor/Walls" unique_id=1987697737 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -3, 9)
+
+[node name="GL_Panel_Wall_Architrave_Column34" parent="Map/Floor0/Corridor/Walls" unique_id=2071060384 instance=ExtResource("8_bmojn")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column36" parent="Map/Floor0/Corridor/Walls" unique_id=1051165098 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 5, -6, 11)
+
+[node name="GL_Panel_Wall_Mid11" parent="Map/Floor0/Corridor/Walls" unique_id=968326676 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -5, 8)
+
+[node name="GL_Panel_Wall_Mid12" parent="Map/Floor0/Corridor/Walls" unique_id=861376331 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -4, 8)
+
+[node name="GL_Panel_Wall_Architrave29" parent="Map/Floor0/Corridor/Walls" unique_id=1103263591 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -6, 10)
+
+[node name="GL_Panel_Wall_Architrave30" parent="Map/Floor0/Corridor/Walls" unique_id=827627089 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -3, 10)
+
+[node name="GL_Panel_Wall_Architrave39" parent="Map/Floor0/Corridor/Walls" unique_id=719563874 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 12.99, -3, 9)
+
+[node name="GL_Panel_Wall_Architrave40" parent="Map/Floor0/Corridor/Walls" unique_id=982106169 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 12.99, -3, 10)
+
+[node name="GL_Panel_Wall_Mid17" parent="Map/Floor0/Corridor/Walls" unique_id=2026710908 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -5, 9)
+
+[node name="GL_Panel_Wall_Mid18" parent="Map/Floor0/Corridor/Walls" unique_id=1686265733 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -4, 9)
+
+[node name="GL_Panel_Wall_Mid_Column57" parent="Map/Floor0/Corridor/Walls" unique_id=1665948647 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column58" parent="Map/Floor0/Corridor/Walls" unique_id=1546272930 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -4, 11)
+
+[node name="GL_Panel_Wall_Mid_Column59" parent="Map/Floor0/Corridor/Walls" unique_id=2145886189 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 5, -5, 15)
+
+[node name="GL_Panel_Wall_Mid_Column60" parent="Map/Floor0/Corridor/Walls" unique_id=1526545270 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 5, -4, 15)
+
+[node name="GL_Panel_Wall_Architrave31" parent="Map/Floor0/Corridor/Walls" unique_id=159521709 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -6, 13)
+
+[node name="GL_Panel_Wall_Architrave32" parent="Map/Floor0/Corridor/Walls" unique_id=1255997468 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -3, 13)
+
+[node name="GL_Panel_Wall_Architrave_Column45" parent="Map/Floor0/Corridor/Walls" unique_id=507055985 instance=ExtResource("8_bmojn")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column47" parent="Map/Floor0/Corridor/Walls" unique_id=72932961 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 5, -6, 15)
+
+[node name="GL_Panel_Wall_Mid25" parent="Map/Floor0/Corridor/Walls" unique_id=125848625 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -5, 12)
+
+[node name="GL_Panel_Wall_Mid26" parent="Map/Floor0/Corridor/Walls" unique_id=2102385152 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -4, 12)
+
+[node name="GL_Panel_Wall_Architrave33" parent="Map/Floor0/Corridor/Walls" unique_id=1552109543 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -6, 14)
+
+[node name="GL_Panel_Wall_Architrave34" parent="Map/Floor0/Corridor/Walls" unique_id=740648271 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 5, -3, 14)
+
+[node name="GL_Panel_Wall_Mid27" parent="Map/Floor0/Corridor/Walls" unique_id=1399484501 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -5, 13)
+
+[node name="GL_Panel_Wall_Mid28" parent="Map/Floor0/Corridor/Walls" unique_id=678095562 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 5, -4, 13)
+
+[node name="GL_Panel_Wall_Mid_Column61" parent="Map/Floor0/Corridor/Walls" unique_id=1723023481 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 13, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column62" parent="Map/Floor0/Corridor/Walls" unique_id=544019630 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 13, -4, 11)
+
+[node name="GL_Panel_Wall_Mid_Column63" parent="Map/Floor0/Corridor/Walls" unique_id=1157471252 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 13, -5, 15)
+
+[node name="GL_Panel_Wall_Mid_Column64" parent="Map/Floor0/Corridor/Walls" unique_id=1329677606 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 13, -4, 15)
+
+[node name="GL_Panel_Wall_Architrave35" parent="Map/Floor0/Corridor/Walls" unique_id=824071067 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 13, -6, 13)
+
+[node name="GL_Panel_Wall_Architrave36" parent="Map/Floor0/Corridor/Walls" unique_id=2134375681 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 13, -3, 13)
+
+[node name="GL_Panel_Wall_Architrave_Column49" parent="Map/Floor0/Corridor/Walls" unique_id=1085345475 instance=ExtResource("8_bmojn")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 13, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column51" parent="Map/Floor0/Corridor/Walls" unique_id=1851855268 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1.15240894e-07, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -1.15240894e-07, 13, -6, 15)
+
+[node name="GL_Panel_Wall_Mid29" parent="Map/Floor0/Corridor/Walls" unique_id=1945409904 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 13, -5, 12)
+
+[node name="GL_Panel_Wall_Mid30" parent="Map/Floor0/Corridor/Walls" unique_id=364488081 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 13, -4, 12)
+
+[node name="GL_Panel_Wall_Architrave37" parent="Map/Floor0/Corridor/Walls" unique_id=576476872 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 13, -6, 14)
+
+[node name="GL_Panel_Wall_Architrave38" parent="Map/Floor0/Corridor/Walls" unique_id=1808128834 instance=ExtResource("24_v21xf")]
+transform = Transform3D(6.1588835e-08, 0, 1, 0, 1, 0, -1, 0, 6.1588835e-08, 13, -3, 14)
+
+[node name="GL_Panel_Wall_Mid31" parent="Map/Floor0/Corridor/Walls" unique_id=119094121 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 13, -5, 13)
+
+[node name="GL_Panel_Wall_Mid32" parent="Map/Floor0/Corridor/Walls" unique_id=1294587585 instance=ExtResource("10_v21xf")]
+transform = Transform3D(2.7818121e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 2.7818121e-08, 13, -4, 13)
+
+[node name="GL_Panel_Wall_Architrave12" parent="Map/Floor0/Corridor/Walls" unique_id=1242371018 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -3, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column38" parent="Map/Floor0/Corridor/Walls" unique_id=2012431045 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -3, 7)
+
+[node name="GL_Panel_Wall_Mid19" parent="Map/Floor0/Corridor/Walls" unique_id=1864509435 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -5, 7)
+
+[node name="GL_Panel_Wall_Mid20" parent="Map/Floor0/Corridor/Walls" unique_id=349316046 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -4, 7)
+
+[node name="GL_Panel_Wall_Architrave13" parent="Map/Floor0/Corridor/Walls" unique_id=1506601355 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column41" parent="Map/Floor0/Corridor/Walls" unique_id=917243457 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column42" parent="Map/Floor0/Corridor/Walls" unique_id=2114842832 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave15" parent="Map/Floor0/Corridor/Walls" unique_id=441424376 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column43" parent="Map/Floor0/Corridor/Walls" unique_id=658574486 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column44" parent="Map/Floor0/Corridor/Walls" unique_id=371016288 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 11)
+
+[node name="GL_Panel_Wall_Mid21" parent="Map/Floor0/Corridor/Walls" unique_id=29144446 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -5, 11)
+
+[node name="GL_Panel_Wall_Mid22" parent="Map/Floor0/Corridor/Walls" unique_id=1520076267 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -4, 11)
+
+[node name="GL_Panel_Wall_Mid23" parent="Map/Floor0/Corridor/Walls" unique_id=168812460 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -5, 11)
+
+[node name="GL_Panel_Wall_Mid24" parent="Map/Floor0/Corridor/Walls" unique_id=1979113137 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -4, 11)
+
+[node name="GL_Asset_Corridor_Alcove_2x2_EndOpening" parent="Map/Floor0/Corridor/Walls" unique_id=948624326 instance=ExtResource("67_oipq4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13, -6.01, 8)
+
 [node name="GL_Asset_Door_Column_Split" parent="Map/Floor0/Corridor/Walls" unique_id=1780190051 instance=ExtResource("39_adjyi")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10, -6, 11)
 
@@ -8187,6 +7575,30 @@ transform = Transform3D(1.3113416e-07, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, 
 [node name="GL_Asset_Ceiling_4x1_End18" parent="Map/Floor0/Corridor/Ceiling" unique_id=1257899601 instance=ExtResource("55_docp2")]
 transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 38, -3, 7)
 
+[node name="GL_Asset_Ceiling_4x1_End25" parent="Map/Floor0/Corridor/Ceiling" unique_id=212297638 instance=ExtResource("55_docp2")]
+transform = Transform3D(1.3113416e-07, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, -1.1464113e-14, -1.3113416e-07, 5, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_End26" parent="Map/Floor0/Corridor/Ceiling" unique_id=1545300492 instance=ExtResource("55_docp2")]
+transform = Transform3D(1.3113416e-07, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, -1.1464113e-14, -1.3113416e-07, 8, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_End27" parent="Map/Floor0/Corridor/Ceiling" unique_id=476053744 instance=ExtResource("55_docp2")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 8, -3, 7)
+
+[node name="GL_Asset_Ceiling_4x1_End28" parent="Map/Floor0/Corridor/Ceiling" unique_id=1859252085 instance=ExtResource("55_docp2")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 10, -3, 7)
+
+[node name="GL_Asset_Ceiling_4x1_Length8" parent="Map/Floor0/Corridor/Ceiling" unique_id=337111726 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 7, -3, 7)
+
+[node name="GL_Asset_Ceiling_4x1_End29" parent="Map/Floor0/Corridor/Ceiling" unique_id=1703206416 instance=ExtResource("55_docp2")]
+transform = Transform3D(1.3113416e-07, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, -1.1464113e-14, -1.3113416e-07, 10, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_End30" parent="Map/Floor0/Corridor/Ceiling" unique_id=1633818818 instance=ExtResource("55_docp2")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 13, -3, 7)
+
+[node name="GL_Asset_Ceiling_4x1_Length9" parent="Map/Floor0/Corridor/Ceiling" unique_id=554840032 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 12, -3, 7)
+
 [node name="Props" type="Node3D" parent="Map/Floor0/Corridor" unique_id=1199244968]
 
 [node name="GL_Prop_Chandelier_LP" parent="Map/Floor0/Corridor/Props" unique_id=718100992 instance=ExtResource("29_3ln10")]
@@ -8194,6 +7606,896 @@ transform = Transform3D(1, 0, 0, 0, 0.65, 0, 0, 0, 1, 33, -1.0359417, 9)
 
 [node name="GL_Prop_Chandelier_LP2" parent="Map/Floor0/Corridor/Props" unique_id=434466956 instance=ExtResource("29_3ln10")]
 transform = Transform3D(1, 0, 0, 0, 0.6, 0, 0, 0, 1, 29, -0.96035993, 9)
+
+[node name="Mortuary" type="Node3D" parent="Map/Floor0" unique_id=525212574]
+
+[node name="Floor" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=780051955]
+
+[node name="GL_Panel_Floor_Stone_Edge_20" parent="Map/Floor0/Mortuary/Floor" unique_id=1925404324 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_21" parent="Map/Floor0/Mortuary/Floor" unique_id=1716222988 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_22" parent="Map/Floor0/Mortuary/Floor" unique_id=360067922 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_23" parent="Map/Floor0/Mortuary/Floor" unique_id=2133552390 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_24" parent="Map/Floor0/Mortuary/Floor" unique_id=1304159412 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_25" parent="Map/Floor0/Mortuary/Floor" unique_id=1631588075 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 11)
+
+[node name="GL_Panel_Floor_Stone65" parent="Map/Floor0/Mortuary/Floor" unique_id=750538023 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 13)
+
+[node name="GL_Panel_Floor_Stone66" parent="Map/Floor0/Mortuary/Floor" unique_id=608156157 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 13)
+
+[node name="GL_Panel_Floor_Stone67" parent="Map/Floor0/Mortuary/Floor" unique_id=812504577 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 13)
+
+[node name="GL_Panel_Floor_Stone69" parent="Map/Floor0/Mortuary/Floor" unique_id=619509119 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 13)
+
+[node name="GL_Panel_Floor_Stone70" parent="Map/Floor0/Mortuary/Floor" unique_id=658842614 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 13)
+
+[node name="GL_Panel_Floor_Stone_Edge_26" parent="Map/Floor0/Mortuary/Floor" unique_id=452196306 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 12)
+
+[node name="GL_Panel_Floor_Stone_Edge_27" parent="Map/Floor0/Mortuary/Floor" unique_id=2143196050 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 13)
+
+[node name="GL_Panel_Floor_Stone71" parent="Map/Floor0/Mortuary/Floor" unique_id=163164705 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 14)
+
+[node name="GL_Panel_Floor_Stone72" parent="Map/Floor0/Mortuary/Floor" unique_id=1153904656 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 14)
+
+[node name="GL_Panel_Floor_Stone73" parent="Map/Floor0/Mortuary/Floor" unique_id=218257707 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 14)
+
+[node name="GL_Panel_Floor_Stone74" parent="Map/Floor0/Mortuary/Floor" unique_id=241383809 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 14)
+
+[node name="GL_Panel_Floor_Stone75" parent="Map/Floor0/Mortuary/Floor" unique_id=468775359 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 14)
+
+[node name="GL_Panel_Floor_Stone76" parent="Map/Floor0/Mortuary/Floor" unique_id=1756275503 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 14)
+
+[node name="GL_Panel_Floor_Stone_Edge_28" parent="Map/Floor0/Mortuary/Floor" unique_id=1355082430 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 13)
+
+[node name="GL_Panel_Floor_Stone_Edge_29" parent="Map/Floor0/Mortuary/Floor" unique_id=1941386497 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 14)
+
+[node name="GL_Panel_Floor_Stone_Corner3" parent="Map/Floor0/Mortuary/Floor" unique_id=333535843 instance=ExtResource("64_ly15n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Corner5" parent="Map/Floor0/Mortuary/Floor" unique_id=1266925303 instance=ExtResource("64_ly15n")]
+transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 13, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_30" parent="Map/Floor0/Mortuary/Floor" unique_id=2108266818 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 7, -6, 15)
+
+[node name="GL_Panel_Floor_Stone_Edge_31" parent="Map/Floor0/Mortuary/Floor" unique_id=503020045 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 6, -6, 15)
+
+[node name="GL_Panel_Floor_Stone_Edge_32" parent="Map/Floor0/Mortuary/Floor" unique_id=1325191112 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 10, -6, 15)
+
+[node name="GL_Panel_Floor_Stone_Edge_33" parent="Map/Floor0/Mortuary/Floor" unique_id=694827018 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 11, -6, 15)
+
+[node name="GL_Panel_Floor_Stone_Edge_34" parent="Map/Floor0/Mortuary/Floor" unique_id=222785991 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 8, -6, 15)
+
+[node name="GL_Panel_Floor_Stone_Edge_35" parent="Map/Floor0/Mortuary/Floor" unique_id=1751917041 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 9, -6, 15)
+
+[node name="GL_Panel_Floor_Stone_Corner6" parent="Map/Floor0/Mortuary/Floor" unique_id=1907169980 instance=ExtResource("64_ly15n")]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 5, -6, 15)
+
+[node name="GL_Panel_Floor_Stone_Corner7" parent="Map/Floor0/Mortuary/Floor" unique_id=148892549 instance=ExtResource("64_ly15n")]
+transform = Transform3D(-1, -8.742278e-08, 0, -8.742278e-08, 1, -8.742278e-08, 7.642742e-15, -8.742278e-08, -1, 13, -6, 15)
+
+[node name="Walls" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=1105526461]
+
+[node name="GL_Panel_Wall_Mid_Column65" parent="Map/Floor0/Mortuary/Walls" unique_id=167125534 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5, 15)
+
+[node name="GL_Panel_Wall_Mid_Column66" parent="Map/Floor0/Mortuary/Walls" unique_id=1573813956 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -4, 15)
+
+[node name="GL_Panel_Wall_Architrave18" parent="Map/Floor0/Mortuary/Walls" unique_id=1364010330 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7, -6, 15)
+
+[node name="GL_Panel_Wall_Architrave21" parent="Map/Floor0/Mortuary/Walls" unique_id=802570803 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, -6, 15)
+
+[node name="GL_Panel_Wall_Architrave22" parent="Map/Floor0/Mortuary/Walls" unique_id=796234455 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9, -6, 15)
+
+[node name="GL_Panel_Wall_Architrave23" parent="Map/Floor0/Mortuary/Walls" unique_id=1669358874 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 10, -6, 15)
+
+[node name="GL_Panel_Wall_Architrave24" parent="Map/Floor0/Mortuary/Walls" unique_id=245563283 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11, -6, 15)
+
+[node name="GL_Panel_Wall_Architrave_Column54" parent="Map/Floor0/Mortuary/Walls" unique_id=1579417551 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 15)
+
+[node name="GL_Panel_Wall_Mid33" parent="Map/Floor0/Mortuary/Walls" unique_id=701337968 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -5, 15)
+
+[node name="GL_Panel_Wall_Mid37" parent="Map/Floor0/Mortuary/Walls" unique_id=216734536 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -5, 15)
+
+[node name="GL_Panel_Wall_Mid38" parent="Map/Floor0/Mortuary/Walls" unique_id=1728944395 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -5, 15)
+
+[node name="GL_Panel_Wall_Mid39" parent="Map/Floor0/Mortuary/Walls" unique_id=1469247050 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -5, 15)
+
+[node name="GL_Panel_Wall_Mid40" parent="Map/Floor0/Mortuary/Walls" unique_id=1291079601 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -5, 15)
+
+[node name="GL_Panel_Wall_Mid41" parent="Map/Floor0/Mortuary/Walls" unique_id=1922063337 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -4, 15)
+
+[node name="GL_Panel_Wall_Mid42" parent="Map/Floor0/Mortuary/Walls" unique_id=1311677808 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -4, 15)
+
+[node name="GL_Panel_Wall_Mid43" parent="Map/Floor0/Mortuary/Walls" unique_id=1108893799 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -4, 15)
+
+[node name="GL_Panel_Wall_Mid44" parent="Map/Floor0/Mortuary/Walls" unique_id=804065708 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -4, 15)
+
+[node name="GL_Panel_Wall_Mid34" parent="Map/Floor0/Mortuary/Walls" unique_id=1586408706 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -4, 15)
+
+[node name="GL_Panel_Wall_Mid_Column67" parent="Map/Floor0/Mortuary/Walls" unique_id=939751816 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5, 15)
+
+[node name="GL_Panel_Wall_Mid_Column68" parent="Map/Floor0/Mortuary/Walls" unique_id=1873675481 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -4, 15)
+
+[node name="GL_Panel_Wall_Architrave20" parent="Map/Floor0/Mortuary/Walls" unique_id=1261208672 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 15)
+
+[node name="GL_Panel_Wall_Architrave_Column56" parent="Map/Floor0/Mortuary/Walls" unique_id=1907392528 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -6, 15)
+
+[node name="GL_Panel_Wall_Mid35" parent="Map/Floor0/Mortuary/Walls" unique_id=1899547578 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -5, 15)
+
+[node name="GL_Panel_Wall_Mid36" parent="Map/Floor0/Mortuary/Walls" unique_id=92229116 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, -4, 15)
+
+[node name="GL_Asset_Gable_Arch_4x2" parent="Map/Floor0/Mortuary/Walls" unique_id=1758210613 instance=ExtResource("71_010k3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5, -3, 7)
+
+[node name="GL_Asset_Gable_Arch_4x4" parent="Map/Floor0/Mortuary/Walls" unique_id=1233854022 instance=ExtResource("71_010k3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5, -3, 11)
+
+[node name="Ceiling" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=1854205414]
+
+[node name="GL_Asset_Ceiling_4x1_End19" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1963379085 instance=ExtResource("55_docp2")]
+transform = Transform3D(1.3113416e-07, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, -1.1464113e-14, -1.3113416e-07, 5, -3, 15)
+
+[node name="GL_Asset_Ceiling_4x1_Length6" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1130846919 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 7, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_Length8" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1860984438 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 8, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_Length9" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1574628313 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 9, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_Length10" parent="Map/Floor0/Mortuary/Ceiling" unique_id=549779968 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 11, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_Length11" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1638285337 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 10, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_End24" parent="Map/Floor0/Mortuary/Ceiling" unique_id=424440442 instance=ExtResource("55_docp2")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 13, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_Length7" parent="Map/Floor0/Mortuary/Ceiling" unique_id=1581810653 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-2.1855693e-07, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 1.9106854e-14, 2.1855693e-07, 12, -3, 11)
+
+[node name="Props" type="Node3D" parent="Map/Floor0/Mortuary" unique_id=39162541]
+
+[node name="Infirmary" type="Node3D" parent="Map/Floor0" unique_id=250168076]
+
+[node name="Floor" type="Node3D" parent="Map/Floor0/Infirmary" unique_id=1815959023]
+
+[node name="GL_Panel_Floor_Stone_Edge_01" parent="Map/Floor0/Infirmary/Floor" unique_id=701589753 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_05" parent="Map/Floor0/Infirmary/Floor" unique_id=1215227946 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_06" parent="Map/Floor0/Infirmary/Floor" unique_id=140399102 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_03" parent="Map/Floor0/Infirmary/Floor" unique_id=135388312 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_02" parent="Map/Floor0/Infirmary/Floor" unique_id=1006104631 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_04" parent="Map/Floor0/Infirmary/Floor" unique_id=994615648 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 7)
+
+[node name="GL_Panel_Floor_Stone" parent="Map/Floor0/Infirmary/Floor" unique_id=1097068465 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 9)
+
+[node name="GL_Panel_Floor_Stone2" parent="Map/Floor0/Infirmary/Floor" unique_id=1067187613 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 9)
+
+[node name="GL_Panel_Floor_Stone3" parent="Map/Floor0/Infirmary/Floor" unique_id=1535983191 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 9)
+
+[node name="GL_Panel_Floor_Stone4" parent="Map/Floor0/Infirmary/Floor" unique_id=1592063201 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 9)
+
+[node name="GL_Panel_Floor_Stone59" parent="Map/Floor0/Infirmary/Floor" unique_id=1902320728 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 6)
+
+[node name="GL_Panel_Floor_Stone61" parent="Map/Floor0/Infirmary/Floor" unique_id=232340416 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 6)
+
+[node name="GL_Panel_Floor_Stone60" parent="Map/Floor0/Infirmary/Floor" unique_id=1028786391 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 5)
+
+[node name="GL_Panel_Floor_Stone62" parent="Map/Floor0/Infirmary/Floor" unique_id=1965294624 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 5)
+
+[node name="GL_Panel_Floor_Stone5" parent="Map/Floor0/Infirmary/Floor" unique_id=1311796387 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 9)
+
+[node name="GL_Panel_Floor_Stone6" parent="Map/Floor0/Infirmary/Floor" unique_id=2073706749 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 9)
+
+[node name="GL_Panel_Floor_Stone_Edge_08" parent="Map/Floor0/Infirmary/Floor" unique_id=860722782 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 8)
+
+[node name="GL_Panel_Floor_Stone_Edge_09" parent="Map/Floor0/Infirmary/Floor" unique_id=729644100 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 9)
+
+[node name="GL_Panel_Floor_Stone7" parent="Map/Floor0/Infirmary/Floor" unique_id=1044328656 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 10)
+
+[node name="GL_Panel_Floor_Stone8" parent="Map/Floor0/Infirmary/Floor" unique_id=386474212 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 10)
+
+[node name="GL_Panel_Floor_Stone9" parent="Map/Floor0/Infirmary/Floor" unique_id=668787671 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 10)
+
+[node name="GL_Panel_Floor_Stone10" parent="Map/Floor0/Infirmary/Floor" unique_id=248611104 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 10)
+
+[node name="GL_Panel_Floor_Stone11" parent="Map/Floor0/Infirmary/Floor" unique_id=969197712 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 10)
+
+[node name="GL_Panel_Floor_Stone12" parent="Map/Floor0/Infirmary/Floor" unique_id=555752174 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 10)
+
+[node name="GL_Panel_Floor_Stone13" parent="Map/Floor0/Infirmary/Floor" unique_id=1717793109 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -6, 11)
+
+[node name="GL_Panel_Floor_Stone14" parent="Map/Floor0/Infirmary/Floor" unique_id=823351520 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -6, 11)
+
+[node name="GL_Panel_Floor_Stone15" parent="Map/Floor0/Infirmary/Floor" unique_id=1583277653 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -6, 11)
+
+[node name="GL_Panel_Floor_Stone16" parent="Map/Floor0/Infirmary/Floor" unique_id=1410281192 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 11)
+
+[node name="GL_Panel_Floor_Stone17" parent="Map/Floor0/Infirmary/Floor" unique_id=269236600 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -6, 11)
+
+[node name="GL_Panel_Floor_Stone18" parent="Map/Floor0/Infirmary/Floor" unique_id=198488582 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -6, 11)
+
+[node name="GL_Panel_Floor_Stone19" parent="Map/Floor0/Infirmary/Floor" unique_id=1886478944 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 9)
+
+[node name="GL_Panel_Floor_Stone20" parent="Map/Floor0/Infirmary/Floor" unique_id=852477655 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -6, 9)
+
+[node name="GL_Panel_Floor_Stone21" parent="Map/Floor0/Infirmary/Floor" unique_id=1144197815 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -6, 9)
+
+[node name="GL_Panel_Floor_Stone22" parent="Map/Floor0/Infirmary/Floor" unique_id=1457456523 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 9)
+
+[node name="GL_Panel_Floor_Stone23" parent="Map/Floor0/Infirmary/Floor" unique_id=1573049046 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 9)
+
+[node name="GL_Panel_Floor_Stone24" parent="Map/Floor0/Infirmary/Floor" unique_id=756007998 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 9)
+
+[node name="GL_Panel_Floor_Stone25" parent="Map/Floor0/Infirmary/Floor" unique_id=1009798197 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 10)
+
+[node name="GL_Panel_Floor_Stone33" parent="Map/Floor0/Infirmary/Floor" unique_id=1284101087 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 11)
+
+[node name="GL_Panel_Floor_Stone26" parent="Map/Floor0/Infirmary/Floor" unique_id=1777648173 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -6, 10)
+
+[node name="GL_Panel_Floor_Stone27" parent="Map/Floor0/Infirmary/Floor" unique_id=1450948730 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -6, 10)
+
+[node name="GL_Panel_Floor_Stone28" parent="Map/Floor0/Infirmary/Floor" unique_id=1372041821 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 10)
+
+[node name="GL_Panel_Floor_Stone29" parent="Map/Floor0/Infirmary/Floor" unique_id=984942511 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 10)
+
+[node name="GL_Panel_Floor_Stone30" parent="Map/Floor0/Infirmary/Floor" unique_id=124470458 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 10)
+
+[node name="GL_Panel_Floor_Stone34" parent="Map/Floor0/Infirmary/Floor" unique_id=1641761077 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 11)
+
+[node name="GL_Panel_Floor_Stone35" parent="Map/Floor0/Infirmary/Floor" unique_id=938028765 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 11)
+
+[node name="GL_Panel_Floor_Stone36" parent="Map/Floor0/Infirmary/Floor" unique_id=2061602896 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 11)
+
+[node name="GL_Panel_Floor_Stone37" parent="Map/Floor0/Infirmary/Floor" unique_id=333618138 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 12)
+
+[node name="GL_Panel_Floor_Stone38" parent="Map/Floor0/Infirmary/Floor" unique_id=1153870948 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 12)
+
+[node name="GL_Panel_Floor_Stone39" parent="Map/Floor0/Infirmary/Floor" unique_id=1307249407 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 12)
+
+[node name="GL_Panel_Floor_Stone40" parent="Map/Floor0/Infirmary/Floor" unique_id=1310937742 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 12)
+
+[node name="GL_Panel_Floor_Stone49" parent="Map/Floor0/Infirmary/Floor" unique_id=2141633743 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 13)
+
+[node name="GL_Panel_Floor_Stone50" parent="Map/Floor0/Infirmary/Floor" unique_id=969931517 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 13)
+
+[node name="GL_Panel_Floor_Stone51" parent="Map/Floor0/Infirmary/Floor" unique_id=1058828722 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 13)
+
+[node name="GL_Panel_Floor_Stone52" parent="Map/Floor0/Infirmary/Floor" unique_id=455205581 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 13)
+
+[node name="GL_Panel_Floor_Stone53" parent="Map/Floor0/Infirmary/Floor" unique_id=1082262262 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 6)
+
+[node name="GL_Panel_Floor_Stone54" parent="Map/Floor0/Infirmary/Floor" unique_id=1062281984 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 6)
+
+[node name="GL_Panel_Floor_Stone55" parent="Map/Floor0/Infirmary/Floor" unique_id=1347628777 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 6)
+
+[node name="GL_Panel_Floor_Stone56" parent="Map/Floor0/Infirmary/Floor" unique_id=196963583 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 6)
+
+[node name="GL_Panel_Floor_Stone41" parent="Map/Floor0/Infirmary/Floor" unique_id=1777239043 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 7)
+
+[node name="GL_Panel_Floor_Stone42" parent="Map/Floor0/Infirmary/Floor" unique_id=633140083 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 7)
+
+[node name="GL_Panel_Floor_Stone43" parent="Map/Floor0/Infirmary/Floor" unique_id=1847603618 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 7)
+
+[node name="GL_Panel_Floor_Stone44" parent="Map/Floor0/Infirmary/Floor" unique_id=1017684828 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 7)
+
+[node name="GL_Panel_Floor_Stone45" parent="Map/Floor0/Infirmary/Floor" unique_id=1128424459 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -6, 8)
+
+[node name="GL_Panel_Floor_Stone46" parent="Map/Floor0/Infirmary/Floor" unique_id=938822301 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 8)
+
+[node name="GL_Panel_Floor_Stone47" parent="Map/Floor0/Infirmary/Floor" unique_id=297452684 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 8)
+
+[node name="GL_Panel_Floor_Stone48" parent="Map/Floor0/Infirmary/Floor" unique_id=1126285129 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -6, 8)
+
+[node name="GL_Panel_Floor_Stone31" parent="Map/Floor0/Infirmary/Floor" unique_id=911600531 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, -6, 9)
+
+[node name="GL_Panel_Floor_Stone32" parent="Map/Floor0/Infirmary/Floor" unique_id=500592256 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, -6, 10)
+
+[node name="GL_Panel_Floor_Stone57" parent="Map/Floor0/Infirmary/Floor" unique_id=1129399021 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, -6, 9)
+
+[node name="GL_Panel_Floor_Stone58" parent="Map/Floor0/Infirmary/Floor" unique_id=1241229767 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, -6, 10)
+
+[node name="GL_Panel_Floor_Stone_Edge_10" parent="Map/Floor0/Infirmary/Floor" unique_id=913859767 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 9)
+
+[node name="GL_Panel_Floor_Stone_Edge_12" parent="Map/Floor0/Infirmary/Floor" unique_id=283815615 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -5.963915, 10)
+
+[node name="GL_Panel_Floor_Stone_Edge_11" parent="Map/Floor0/Infirmary/Floor" unique_id=1406388535 instance=ExtResource("63_0fnq3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, -5.963915, 10)
+
+[node name="GL_Panel_Floor_Stone_Corner" parent="Map/Floor0/Infirmary/Floor" unique_id=860637402 instance=ExtResource("64_ly15n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Corner2" parent="Map/Floor0/Infirmary/Floor" unique_id=960889212 instance=ExtResource("64_ly15n")]
+transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 13, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Corner4" parent="Map/Floor0/Infirmary/Floor" unique_id=784348412 instance=ExtResource("64_ly15n")]
+transform = Transform3D(4.371139e-08, 3.821371e-15, -1, 8.742278e-08, -1, 0, -1, -8.742278e-08, -4.371139e-08, 13, -6, 11)
+
+[node name="GL_Panel_Floor_Stone68" parent="Map/Floor0/Infirmary/Floor" unique_id=69043928 instance=ExtResource("31_nlrb5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -6, 13)
+
+[node name="GL_Panel_Floor_Stone_Edge_07" parent="Map/Floor0/Infirmary/Floor" unique_id=1264398225 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_13" parent="Map/Floor0/Infirmary/Floor" unique_id=1693548839 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_14" parent="Map/Floor0/Infirmary/Floor" unique_id=1511120776 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 16, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_15" parent="Map/Floor0/Infirmary/Floor" unique_id=343368522 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 15, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_16" parent="Map/Floor0/Infirmary/Floor" unique_id=269823805 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_17" parent="Map/Floor0/Infirmary/Floor" unique_id=1201027277 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22, -6, 11)
+
+[node name="GL_Panel_Floor_Stone_Edge_18" parent="Map/Floor0/Infirmary/Floor" unique_id=1995629384 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 22, -6, 7)
+
+[node name="GL_Panel_Floor_Stone_Edge_19" parent="Map/Floor0/Infirmary/Floor" unique_id=1353116593 instance=ExtResource("55_3h2ip")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 21, -6, 7)
+
+[node name="Walls" type="Node3D" parent="Map/Floor0/Infirmary" unique_id=527166166]
+
+[node name="GL_Panel_Wall_Mid_Column25" parent="Map/Floor0/Infirmary/Walls" unique_id=72443327 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -5, 8)
+
+[node name="GL_Panel_Wall_Mid_Column26" parent="Map/Floor0/Infirmary/Walls" unique_id=2067329278 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, -5, 10)
+
+[node name="GL_Panel_Wall_Mid_Column29" parent="Map/Floor0/Infirmary/Walls" unique_id=982664928 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, -4, 10)
+
+[node name="GL_Panel_Wall_Mid_Column30" parent="Map/Floor0/Infirmary/Walls" unique_id=1765392305 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -4, 8)
+
+[node name="GL_Panel_Portcullis_Base" parent="Map/Floor0/Infirmary/Walls" unique_id=292082694 instance=ExtResource("65_h2prj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -5.5, 6.5)
+
+[node name="GL_Panel_Portcullis_Base2" parent="Map/Floor0/Infirmary/Walls" unique_id=2034628717 instance=ExtResource("65_h2prj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -5.5, 6.5)
+
+[node name="GL_Panel_Portcullis" parent="Map/Floor0/Infirmary/Walls" unique_id=2097840262 instance=ExtResource("66_jt3ta")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -5.5, 6.5)
+
+[node name="GL_Panel_Portcullis2" parent="Map/Floor0/Infirmary/Walls" unique_id=236718580 instance=ExtResource("66_jt3ta")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -5.5, 6.5)
+
+[node name="GL_Panel_Portcullis3" parent="Map/Floor0/Infirmary/Walls" unique_id=1693854685 instance=ExtResource("66_jt3ta")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -4.5, 6.5)
+
+[node name="GL_Panel_Portcullis4" parent="Map/Floor0/Infirmary/Walls" unique_id=1196587208 instance=ExtResource("66_jt3ta")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -4.5, 6.5)
+
+[node name="GL_Panel_Portcullis5" parent="Map/Floor0/Infirmary/Walls" unique_id=1577391690 instance=ExtResource("66_jt3ta")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.127, -3.9974108, 6.5)
+
+[node name="GL_Panel_Portcullis6" parent="Map/Floor0/Infirmary/Walls" unique_id=1217842514 instance=ExtResource("66_jt3ta")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.127, -3.9974108, 6.5)
+
+[node name="GL_Panel_Wall_Architrave_Column14" parent="Map/Floor0/Infirmary/Walls" unique_id=1383691417 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -6, 8)
+
+[node name="GL_Panel_Wall_Architrave_Column15" parent="Map/Floor0/Infirmary/Walls" unique_id=1290442760 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, -6, 10)
+
+[node name="GL_Asset_Corridor_Alcove_2x2_EndOpening2" parent="Map/Floor0/Infirmary/Walls" unique_id=92767410 instance=ExtResource("67_oipq4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, -6, 10)
+
+[node name="GL_Asset_Door" parent="Map/Floor0/Infirmary/Walls" unique_id=1821343503 instance=ExtResource("68_teqp1")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13.772879, -6, 8)
+
+[node name="GL_Asset_Door2" parent="Map/Floor0/Infirmary/Walls" unique_id=1025281258 instance=ExtResource("68_teqp1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 14.227237, -6.02, 10)
+
+[node name="GL_Panel_Wall_Architrave_Column2" parent="Map/Floor0/Infirmary/Walls" unique_id=1000211890 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave5" parent="Map/Floor0/Infirmary/Walls" unique_id=902403197 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -6, 11)
+
+[node name="GL_Panel_Wall_Mid_Column3" parent="Map/Floor0/Infirmary/Walls" unique_id=1051455999 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column4" parent="Map/Floor0/Infirmary/Walls" unique_id=366618623 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17, -4, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column21" parent="Map/Floor0/Infirmary/Walls" unique_id=2071092670 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -6, 11)
+
+[node name="GL_Panel_Wall_Mid_Column7" parent="Map/Floor0/Infirmary/Walls" unique_id=192832310 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column8" parent="Map/Floor0/Infirmary/Walls" unique_id=48486508 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -4, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column23" parent="Map/Floor0/Infirmary/Walls" unique_id=1015002698 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 17, -6, 13)
+
+[node name="GL_Panel_Wall_Mid_Column11" parent="Map/Floor0/Infirmary/Walls" unique_id=2105786883 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 17, -5, 13)
+
+[node name="GL_Panel_Wall_Mid_Column12" parent="Map/Floor0/Infirmary/Walls" unique_id=336517472 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 17, -4, 13)
+
+[node name="GL_Panel_Wall_Architrave_Column25" parent="Map/Floor0/Infirmary/Walls" unique_id=1510941471 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -6, 11)
+
+[node name="GL_Panel_Wall_Mid_Column23" parent="Map/Floor0/Infirmary/Walls" unique_id=1209585259 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column24" parent="Map/Floor0/Infirmary/Walls" unique_id=476989101 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -4, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column52" parent="Map/Floor0/Infirmary/Walls" unique_id=1084150244 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.98, -6, 10.875695)
+
+[node name="GL_Panel_Wall_Mid_Column70" parent="Map/Floor0/Infirmary/Walls" unique_id=764144006 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.98, -5, 10.875695)
+
+[node name="GL_Panel_Wall_Mid_Column71" parent="Map/Floor0/Infirmary/Walls" unique_id=1906194108 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.98, -4, 10.875695)
+
+[node name="GL_Panel_Wall_Architrave_Column27" parent="Map/Floor0/Infirmary/Walls" unique_id=593253023 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 21, -6, 13)
+
+[node name="GL_Panel_Wall_Mid_Column27" parent="Map/Floor0/Infirmary/Walls" unique_id=1181662550 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 21, -5, 13)
+
+[node name="GL_Panel_Wall_Mid_Column28" parent="Map/Floor0/Infirmary/Walls" unique_id=1702825629 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 21, -4, 13)
+
+[node name="GL_Panel_Wall_Architrave_Column29" parent="Map/Floor0/Infirmary/Walls" unique_id=1333234986 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, 17, -6, 13)
+
+[node name="GL_Panel_Wall_Mid_Column15" parent="Map/Floor0/Infirmary/Walls" unique_id=386822083 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, 17, -5, 13)
+
+[node name="GL_Panel_Wall_Mid_Column16" parent="Map/Floor0/Infirmary/Walls" unique_id=1042936882 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, 17, -4, 13)
+
+[node name="GL_Panel_Wall_Architrave_Column31" parent="Map/Floor0/Infirmary/Walls" unique_id=2012016010 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -6, 13)
+
+[node name="GL_Panel_Wall_Mid_Column19" parent="Map/Floor0/Infirmary/Walls" unique_id=971334210 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -5, 13)
+
+[node name="GL_Panel_Wall_Mid_Column20" parent="Map/Floor0/Infirmary/Walls" unique_id=45574560 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -4, 13)
+
+[node name="GL_Panel_Wall_Mid9" parent="Map/Floor0/Infirmary/Walls" unique_id=1726257104 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -5, 11)
+
+[node name="GL_Panel_Wall_Mid10" parent="Map/Floor0/Infirmary/Walls" unique_id=632334582 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -4, 11)
+
+[node name="GL_Panel_Wall_Architrave_Column33" parent="Map/Floor0/Infirmary/Walls" unique_id=2116006878 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -6, 11)
+
+[node name="GL_Panel_Wall_Architrave7" parent="Map/Floor0/Infirmary/Walls" unique_id=2095706001 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -6, 11)
+
+[node name="GL_Panel_Wall_Mid_Column31" parent="Map/Floor0/Infirmary/Walls" unique_id=1314701852 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -5, 11)
+
+[node name="GL_Panel_Wall_Mid_Column32" parent="Map/Floor0/Infirmary/Walls" unique_id=883398350 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -4, 11)
+
+[node name="GL_Panel_Wall_Mid15" parent="Map/Floor0/Infirmary/Walls" unique_id=2116898822 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -5, 11)
+
+[node name="GL_Panel_Wall_Mid16" parent="Map/Floor0/Infirmary/Walls" unique_id=1978193852 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -4, 11)
+
+[node name="GL_Panel_Wall_Architrave9" parent="Map/Floor0/Infirmary/Walls" unique_id=644147925 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -6, 13)
+
+[node name="GL_Panel_Wall_Architrave10" parent="Map/Floor0/Infirmary/Walls" unique_id=503767696 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -3, 13)
+
+[node name="GL_Panel_Wall_Mid13" parent="Map/Floor0/Infirmary/Walls" unique_id=1860930006 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -5, 13)
+
+[node name="GL_Panel_Wall_Mid14" parent="Map/Floor0/Infirmary/Walls" unique_id=1714896864 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -4, 13)
+
+[node name="GL_Panel_Wall_Architrave11" parent="Map/Floor0/Infirmary/Walls" unique_id=1099544079 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -6, 13)
+
+[node name="GL_Panel_Wall_Architrave12" parent="Map/Floor0/Infirmary/Walls" unique_id=671378733 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -3, 13)
+
+[node name="GL_Panel_Wall_Architrave25" parent="Map/Floor0/Infirmary/Walls" unique_id=2064281974 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23, -3, 9)
+
+[node name="GL_Panel_Wall_Architrave26" parent="Map/Floor0/Infirmary/Walls" unique_id=1832575709 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23, -3, 10)
+
+[node name="GL_Panel_Wall_Mid21" parent="Map/Floor0/Infirmary/Walls" unique_id=216614463 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -5, 13)
+
+[node name="GL_Panel_Wall_Mid22" parent="Map/Floor0/Infirmary/Walls" unique_id=678517689 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -4, 13)
+
+[node name="GL_Panel_Wall_Architrave_Column35" parent="Map/Floor0/Infirmary/Walls" unique_id=1057890753 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -6, 7)
+
+[node name="GL_Panel_Wall_Architrave13" parent="Map/Floor0/Infirmary/Walls" unique_id=1789046956 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -6, 6.9999995)
+
+[node name="GL_Panel_Wall_Mid_Column35" parent="Map/Floor0/Infirmary/Walls" unique_id=290018943 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column36" parent="Map/Floor0/Infirmary/Walls" unique_id=364690226 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 21, -4, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column37" parent="Map/Floor0/Infirmary/Walls" unique_id=3794371 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 21, -6, 7)
+
+[node name="GL_Panel_Wall_Mid_Column39" parent="Map/Floor0/Infirmary/Walls" unique_id=917874115 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 21, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column40" parent="Map/Floor0/Infirmary/Walls" unique_id=1074547863 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 21, -4, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column51" parent="Map/Floor0/Infirmary/Walls" unique_id=1834495722 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 22.98, -6, 7.109486)
+
+[node name="GL_Panel_Wall_Mid_Column67" parent="Map/Floor0/Infirmary/Walls" unique_id=631165826 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 22.98, -5, 7.109486)
+
+[node name="GL_Panel_Wall_Mid_Column68" parent="Map/Floor0/Infirmary/Walls" unique_id=791574545 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 22.98, -4, 7.109486)
+
+[node name="GL_Panel_Wall_Architrave_Column39" parent="Map/Floor0/Infirmary/Walls" unique_id=1062051503 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -6, 5)
+
+[node name="GL_Panel_Wall_Mid_Column43" parent="Map/Floor0/Infirmary/Walls" unique_id=926563783 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -5, 5)
+
+[node name="GL_Panel_Wall_Mid_Column44" parent="Map/Floor0/Infirmary/Walls" unique_id=1215682624 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 21, -4, 5)
+
+[node name="GL_Panel_Wall_Architrave_Column41" parent="Map/Floor0/Infirmary/Walls" unique_id=1267970497 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 17, -6, 7)
+
+[node name="GL_Panel_Wall_Mid_Column47" parent="Map/Floor0/Infirmary/Walls" unique_id=1545161912 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 17, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column48" parent="Map/Floor0/Infirmary/Walls" unique_id=2116671560 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 17, -4, 7)
+
+[node name="GL_Panel_Wall_Architrave_Column43" parent="Map/Floor0/Infirmary/Walls" unique_id=79775937 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -6, 5)
+
+[node name="GL_Panel_Wall_Mid_Column51" parent="Map/Floor0/Infirmary/Walls" unique_id=1412394434 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -5, 5)
+
+[node name="GL_Panel_Wall_Mid_Column52" parent="Map/Floor0/Infirmary/Walls" unique_id=1550815024 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 17, -4, 5)
+
+[node name="GL_Panel_Wall_Architrave_Column45" parent="Map/Floor0/Infirmary/Walls" unique_id=745108552 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -6, 5)
+
+[node name="GL_Panel_Wall_Mid_Column55" parent="Map/Floor0/Infirmary/Walls" unique_id=525012887 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -5, 5)
+
+[node name="GL_Panel_Wall_Mid_Column56" parent="Map/Floor0/Infirmary/Walls" unique_id=1766909191 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, 21, -4, 5)
+
+[node name="GL_Panel_Wall_Architrave_Column47" parent="Map/Floor0/Infirmary/Walls" unique_id=39688318 instance=ExtResource("8_bmojn")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 17, -6, 5)
+
+[node name="GL_Panel_Wall_Mid_Column59" parent="Map/Floor0/Infirmary/Walls" unique_id=2147127096 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 17, -5, 5)
+
+[node name="GL_Panel_Wall_Mid_Column60" parent="Map/Floor0/Infirmary/Walls" unique_id=1600866500 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 17, -4, 5)
+
+[node name="GL_Panel_Wall_Mid25" parent="Map/Floor0/Infirmary/Walls" unique_id=1686674475 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -5, 6.9999995)
+
+[node name="GL_Panel_Wall_Mid26" parent="Map/Floor0/Infirmary/Walls" unique_id=658664660 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, -4, 6.9999995)
+
+[node name="GL_Panel_Wall_Architrave21" parent="Map/Floor0/Infirmary/Walls" unique_id=1753873477 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -6, 6.702799)
+
+[node name="GL_Panel_Wall_Mid41" parent="Map/Floor0/Infirmary/Walls" unique_id=1401287051 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -5, 6.702799)
+
+[node name="GL_Panel_Wall_Mid42" parent="Map/Floor0/Infirmary/Walls" unique_id=2112464506 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -4, 6.702799)
+
+[node name="GL_Panel_Wall_Architrave22" parent="Map/Floor0/Infirmary/Walls" unique_id=663568680 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -6, 10.315456)
+
+[node name="GL_Panel_Wall_Mid50" parent="Map/Floor0/Infirmary/Walls" unique_id=1387937266 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -5, 10.315456)
+
+[node name="GL_Panel_Wall_Architrave_Column49" parent="Map/Floor0/Infirmary/Walls" unique_id=434684457 instance=ExtResource("8_bmojn")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 17, -6, 7)
+
+[node name="GL_Panel_Wall_Mid51" parent="Map/Floor0/Infirmary/Walls" unique_id=1699302637 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 22.99, -4, 10.315456)
+
+[node name="GL_Panel_Wall_Architrave15" parent="Map/Floor0/Infirmary/Walls" unique_id=712280476 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 15, -6, 7)
+
+[node name="GL_Panel_Wall_Mid_Column63" parent="Map/Floor0/Infirmary/Walls" unique_id=2028711190 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 17, -5, 7)
+
+[node name="GL_Panel_Wall_Mid_Column64" parent="Map/Floor0/Infirmary/Walls" unique_id=1004472604 instance=ExtResource("9_m5qlg")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 17, -4, 7)
+
+[node name="GL_Panel_Wall_Mid29" parent="Map/Floor0/Infirmary/Walls" unique_id=1477686205 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 15, -5, 7)
+
+[node name="GL_Panel_Wall_Mid30" parent="Map/Floor0/Infirmary/Walls" unique_id=1702707571 instance=ExtResource("10_v21xf")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 15, -4, 7)
+
+[node name="GL_Panel_Wall_Architrave17" parent="Map/Floor0/Infirmary/Walls" unique_id=19462119 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, -6, 5)
+
+[node name="GL_Panel_Wall_Mid33" parent="Map/Floor0/Infirmary/Walls" unique_id=1755649649 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, -5, 5)
+
+[node name="GL_Panel_Wall_Mid34" parent="Map/Floor0/Infirmary/Walls" unique_id=1663672558 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, -4, 5)
+
+[node name="GL_Panel_Wall_Architrave19" parent="Map/Floor0/Infirmary/Walls" unique_id=1784218109 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19, -6, 5)
+
+[node name="GL_Panel_Wall_Mid37" parent="Map/Floor0/Infirmary/Walls" unique_id=911806502 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19, -5, 5)
+
+[node name="GL_Panel_Wall_Architrave23" parent="Map/Floor0/Infirmary/Walls" unique_id=1751948409 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-8.940697e-08, 0, 1, 0, 1, 0, -1, 0, -8.940697e-08, 15.01, -3, 9)
+
+[node name="GL_Panel_Wall_Mid38" parent="Map/Floor0/Infirmary/Walls" unique_id=1011848319 instance=ExtResource("10_v21xf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19, -4, 5)
+
+[node name="GL_Asset_Gable_Arch_4x3" parent="Map/Floor0/Infirmary/Walls" unique_id=652056036 instance=ExtResource("71_010k3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23, -3, 11)
+
+[node name="GL_Asset_Gable_Arch_4x4" parent="Map/Floor0/Infirmary/Walls" unique_id=1050182704 instance=ExtResource("71_010k3")]
+transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, 21, -3, 13)
+
+[node name="GL_Panel_Wall_Architrave18" parent="Map/Floor0/Infirmary/Walls" unique_id=1868571112 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, -3, 5)
+
+[node name="GL_Panel_Wall_Architrave20" parent="Map/Floor0/Infirmary/Walls" unique_id=1362116863 instance=ExtResource("24_v21xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -3, 5)
+
+[node name="GL_Asset_Gable_Arch_4x5" parent="Map/Floor0/Infirmary/Walls" unique_id=1941318521 instance=ExtResource("71_010k3")]
+transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, 21, -3, 5)
+
+[node name="GL_Panel_Wall_Architrave24" parent="Map/Floor0/Infirmary/Walls" unique_id=1242676379 instance=ExtResource("24_v21xf")]
+transform = Transform3D(-8.940697e-08, 0, 1, 0, 1, 0, -1, 0, -8.940697e-08, 15.01, -3, 10)
+
+[node name="GL_Asset_Corridor_Alcove_2x3_EndOpening" parent="Map/Floor0/Infirmary/Walls" unique_id=863632198 instance=ExtResource("22_adjyi")]
+transform = Transform3D(-6.664475e-08, 0, -1, 0, 1, 0, 1.5246542, 0, -4.371139e-08, 23.01, -6, 7.505)
+
+[node name="Ceiling" type="Node3D" parent="Map/Floor0/Infirmary" unique_id=1311636905]
+
+[node name="GL_Asset_Ceiling_4x4_Cross" parent="Map/Floor0/Infirmary/Ceiling" unique_id=783851169 instance=ExtResource("71_teqp1")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 19, -3, 11)
+
+[node name="GL_Asset_Gable_Arch_4x2" parent="Map/Floor0/Infirmary/Ceiling" unique_id=1909517117 instance=ExtResource("71_010k3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.01, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_End" parent="Map/Floor0/Infirmary/Ceiling" unique_id=473180890 instance=ExtResource("55_docp2")]
+transform = Transform3D(-4.371139e-08, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, 3.821371e-15, 4.371139e-08, 15, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_Length" parent="Map/Floor0/Infirmary/Ceiling" unique_id=1564801584 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-4.371139e-08, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 3.821371e-15, 4.371139e-08, 17, -3, 7)
+
+[node name="GL_Asset_Ceiling_4x1_End2" parent="Map/Floor0/Infirmary/Ceiling" unique_id=524092047 instance=ExtResource("55_docp2")]
+transform = Transform3D(-4.371139e-08, -8.742278e-08, -1, 0, -1, 8.742278e-08, -1, 3.821371e-15, 4.371139e-08, 23, -3, 7)
+
+[node name="GL_Asset_Ceiling_4x1_Length2" parent="Map/Floor0/Infirmary/Ceiling" unique_id=1583144148 instance=ExtResource("56_3ln10")]
+transform = Transform3D(1.3113416e-07, 8.742278e-08, 1, 0, -1, 8.742278e-08, 1, -1.1464113e-14, -1.3113416e-07, 21, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_End3" parent="Map/Floor0/Infirmary/Ceiling" unique_id=2134308350 instance=ExtResource("55_docp2")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 21, -3, 13)
+
+[node name="GL_Asset_Ceiling_4x1_Length3" parent="Map/Floor0/Infirmary/Ceiling" unique_id=1994262474 instance=ExtResource("56_3ln10")]
+transform = Transform3D(-1, 7.642743e-15, 8.742277e-08, 0, -1, 8.742278e-08, 8.742277e-08, 8.742278e-08, 1, 17, -3, 11)
+
+[node name="GL_Asset_Ceiling_4x1_End4" parent="Map/Floor0/Infirmary/Ceiling" unique_id=833053186 instance=ExtResource("55_docp2")]
+transform = Transform3D(-1, -7.642742e-15, -8.742278e-08, 0, -1, 8.742278e-08, -8.742278e-08, 8.742278e-08, 1, 17, -3, 5)
+
+[node name="GL_Asset_Ceiling_4x1_Length4" parent="Map/Floor0/Infirmary/Ceiling" unique_id=30612341 instance=ExtResource("56_3ln10")]
+transform = Transform3D(1, -8.4703295e-22, 7.1054274e-15, 0, -1, 8.742278e-08, 7.1054274e-15, -8.742278e-08, -1, 21, -3, 7)
+
+[node name="Props" type="Node3D" parent="Map/Floor0/Infirmary" unique_id=1727400692]
+
+[node name="table1" parent="Map/Floor0/Infirmary/Props" unique_id=486665479 instance=ExtResource("73_ot7pd")]
+transform = Transform3D(0.8651087, 0, 0.50158435, 0, 1, 0, -0.50158435, 0, 0.8651087, 17.755976, -5.9933395, 5.678329)
+
+[node name="bucket1" parent="Map/Floor0/Infirmary/Props" unique_id=1495578236 instance=ExtResource("74_5mipf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.714302, -5.992714, 6.0762773)
+
+[node name="bucket2" parent="Map/Floor0/Infirmary/Props" unique_id=1983379811 instance=ExtResource("74_5mipf")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 19.591255, -5.992714, 12.467391)
+
+[node name="crate1" parent="Map/Floor0/Infirmary/Props" unique_id=1831270523 instance=ExtResource("75_knxri")]
+transform = Transform3D(0.9731537, 0, 0.23015627, 0, 1, 0, -0.23015627, 0, 0.9731537, 17.521992, -5.9565496, 12.337875)
+
+[node name="crate2" parent="Map/Floor0/Infirmary/Props" unique_id=57646809 instance=ExtResource("75_knxri")]
+transform = Transform3D(0.9999081, 0, -0.013558656, 0, 1, 0, 0.013558656, 0, 0.9999081, 18.258226, -5.9565496, 11.994818)
+
+[node name="crate4" parent="Map/Floor0/Infirmary/Props" unique_id=504941900 instance=ExtResource("75_knxri")]
+transform = Transform3D(0.9729281, 0, 0.23110822, 0, 1, 0, -0.23110822, 0, 0.9729281, 17.785742, -5.354391, 11.994818)
+
+[node name="crate3" parent="Map/Floor0/Infirmary/Props" unique_id=1822668340 instance=ExtResource("75_knxri")]
+transform = Transform3D(0.9104388, 0, 0.413644, 0, 1, 0, -0.413644, 0, 0.9104388, 17.48473, -5.9565496, 11.4854)
+
+[node name="table2" parent="Map/Floor0/Infirmary/Props" unique_id=587937059 instance=ExtResource("73_ot7pd")]
+transform = Transform3D(0.08776436, 0, 0.99614125, 0, 1, 0, -0.99614125, 0, 0.08776436, 20.419031, -6.014, 12.156644)
+
+[node name="candlestick1" parent="Map/Floor0/Infirmary/Props" unique_id=1579125303 instance=ExtResource("39_3f3cw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.528988, -5.226513, 11.799986)
+
+[node name="candlestick3" parent="Map/Floor0/Infirmary/Props" unique_id=1460991912 instance=ExtResource("39_3f3cw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.47583, -5.363274, 11.703044)
+
+[node name="candlestick2" parent="Map/Floor0/Infirmary/Props" unique_id=513926958 instance=ExtResource("39_3f3cw")]
+transform = Transform3D(1, 0, 0, 0, 1.5, 0, 0, 0, 1, 20.62315, -5.226513, 11.963765)
+
+[node name="GL_Prop_Bowl_Clay" parent="Map/Floor0/Infirmary/Props" unique_id=522289897 instance=ExtResource("76_ddpxj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.562326, -5.3451233, 11.411379)
+
+[node name="wardrobe1" parent="Map/Floor0/Infirmary/Props" unique_id=686852645 instance=ExtResource("63_ws7sy")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20.681763, -6.00847, 6.0109034)
+
+[node name="candlestick4" parent="Map/Floor0/Infirmary/Props" unique_id=891157737 instance=ExtResource("39_3f3cw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.032476, -5.210571, 5.4153843)
+
+[node name="GL_Prop_Chandelier_LP" parent="Map/Floor0/Infirmary/Props" unique_id=176127878 instance=ExtResource("29_3ln10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.977566, -0.43937278, 8.977451)
+
+[node name="stretcher_bloody" parent="Map/Floor0/Infirmary/Props" unique_id=1026644085 instance=ExtResource("82_w6bfi")]
+transform = Transform3D(-4.8376283e-08, 0, 1.4487762, 0, 1, 0, -1.1067203, 0, -6.332802e-08, 17.246433, -5.996854, 6.5269527)
+
+[node name="shelf_jars2" parent="Map/Floor0/Infirmary/Props" unique_id=968753615 instance=ExtResource("83_5shuy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.274357, -5.8870354, 5.376042)
 
 [node name="Cells" type="Node3D" parent="Map/Floor0" unique_id=1527026480]
 
@@ -8466,6 +8768,11 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 28, 
 [node name="GL_Panel_Wall_Mid20" parent="Map/Floor0/Cells/Cell1/Ceiling" unique_id=1845311672 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 27, -3, 5)
 
+[node name="Props" type="Node3D" parent="Map/Floor0/Cells/Cell1" unique_id=590913816]
+
+[node name="cell_bed" parent="Map/Floor0/Cells/Cell1/Props" unique_id=506380720 instance=ExtResource("83_1d3y4")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 25.759647, -5.965195, 3.322016)
+
 [node name="Cell2" type="Node3D" parent="Map/Floor0/Cells" unique_id=1271618390]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
 
@@ -8700,6 +9007,11 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 28, 
 [node name="GL_Panel_Wall_Mid20" parent="Map/Floor0/Cells/Cell2/Ceiling" unique_id=1461557133 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 27, -3, 5)
 
+[node name="Props" type="Node3D" parent="Map/Floor0/Cells/Cell2" unique_id=1424715024]
+
+[node name="cell_bed" parent="Map/Floor0/Cells/Cell2/Props" unique_id=889642722 instance=ExtResource("83_1d3y4")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 25.759647, -5.965195, 3.322016)
+
 [node name="Cell3" type="Node3D" parent="Map/Floor0/Cells" unique_id=1777749955]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
 
@@ -8933,6 +9245,11 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 28, 
 
 [node name="GL_Panel_Wall_Mid20" parent="Map/Floor0/Cells/Cell3/Ceiling" unique_id=1014149273 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 27, -3, 5)
+
+[node name="Props" type="Node3D" parent="Map/Floor0/Cells/Cell3" unique_id=33294122]
+
+[node name="cell_bed" parent="Map/Floor0/Cells/Cell3/Props" unique_id=543078160 instance=ExtResource("83_1d3y4")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 25.759647, -5.965195, 3.322016)
 
 [node name="Cell4" type="Node3D" parent="Map/Floor0/Cells" unique_id=1993338068]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 62, 0, 18)
@@ -9204,6 +9521,11 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 28, 
 [node name="GL_Panel_Wall_Mid20" parent="Map/Floor0/Cells/Cell4/Ceiling" unique_id=1391018098 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 27, -3, 5)
 
+[node name="Props" type="Node3D" parent="Map/Floor0/Cells/Cell4" unique_id=1429862726]
+
+[node name="cell_bed" parent="Map/Floor0/Cells/Cell4/Props" unique_id=1747851913 instance=ExtResource("83_1d3y4")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 25.759647, -5.965195, 3.322016)
+
 [node name="Cell5" type="Node3D" parent="Map/Floor0/Cells" unique_id=312456625]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 58, 0, 18)
 
@@ -9438,6 +9760,11 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 28, 
 [node name="GL_Panel_Wall_Mid20" parent="Map/Floor0/Cells/Cell5/Ceiling" unique_id=118539080 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 27, -3, 5)
 
+[node name="Props" type="Node3D" parent="Map/Floor0/Cells/Cell5" unique_id=1080727100]
+
+[node name="cell_bed" parent="Map/Floor0/Cells/Cell5/Props" unique_id=946923338 instance=ExtResource("83_1d3y4")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 25.759647, -5.965195, 3.322016)
+
 [node name="Cell6" type="Node3D" parent="Map/Floor0/Cells" unique_id=2125030437]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 54, 0, 18)
 
@@ -9671,3 +9998,8 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 28, 
 
 [node name="GL_Panel_Wall_Mid20" parent="Map/Floor0/Cells/Cell6/Ceiling" unique_id=592754426 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 27, -3, 5)
+
+[node name="Props" type="Node3D" parent="Map/Floor0/Cells/Cell6" unique_id=1671495980]
+
+[node name="cell_bed" parent="Map/Floor0/Cells/Cell6/Props" unique_id=978421990 instance=ExtResource("83_1d3y4")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 25.759647, -5.965195, 3.322016)
