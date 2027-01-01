@@ -9,6 +9,7 @@
 - [ ] Add candle flames to the wrong-house candlesticks, with flickering OmniLight3D illumination and glow.
 - [ ] Add drifting, softly glowing dust particles to the air for atmosphere.
 - [ ] Make windows cast sunlight or moonlight into rooms, with visible beams and shadows.
+- [ ] Add rats crawling on the floor (they go into hiding).
 
 ## UI
 - [ ] Add a brightness control to the UI.
