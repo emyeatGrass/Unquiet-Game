@@ -254,18 +254,6 @@ transform = Transform3D(1, 0, -8.940697e-08, 0, 1, 0, 8.940697e-08, 0, 1, 0, 1, 
 [node name="GL_Panel_Wall_Mid_Column27" parent="Map/Floor1/DirectorOffice/Walls" unique_id=1882811714 instance=ExtResource("9_m5qlg")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 4, 2, 0)
 
-[node name="GL_Panel_Wall_Architrave_Column11" parent="Map/Floor1/DirectorOffice/Walls" unique_id=1321374345 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 0, 6)
-
-[node name="GL_Panel_Wall_Mid_Column29" parent="Map/Floor1/DirectorOffice/Walls" unique_id=1075132435 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 1, 6)
-
-[node name="GL_Panel_Wall_Mid_Column30" parent="Map/Floor1/DirectorOffice/Walls" unique_id=439076902 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 2, 6)
-
-[node name="GL_Panel_Wall_Mid_Column31" parent="Map/Floor1/DirectorOffice/Walls" unique_id=109247872 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 3, 6)
-
 [node name="GL_Panel_Wall_Architrave_Column12" parent="Map/Floor1/DirectorOffice/Walls" unique_id=1481393258 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 4, 0, 3)
 
@@ -292,18 +280,6 @@ transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 0,
 
 [node name="GL_Panel_Wall_Mid_Column39" parent="Map/Floor1/DirectorOffice/Walls" unique_id=2074701377 instance=ExtResource("9_m5qlg")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 0, 2, 0)
-
-[node name="GL_Panel_Wall_Architrave_Column15" parent="Map/Floor1/DirectorOffice/Walls" unique_id=68674723 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 0, 6)
-
-[node name="GL_Panel_Wall_Mid_Column41" parent="Map/Floor1/DirectorOffice/Walls" unique_id=484456003 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 1, 6)
-
-[node name="GL_Panel_Wall_Mid_Column42" parent="Map/Floor1/DirectorOffice/Walls" unique_id=908175226 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 2, 6)
-
-[node name="GL_Panel_Wall_Mid_Column43" parent="Map/Floor1/DirectorOffice/Walls" unique_id=433768421 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 3, 6)
 
 [node name="GL_Panel_Wall_Architrave_Column16" parent="Map/Floor1/DirectorOffice/Walls" unique_id=1653129486 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 0, 0, 3)
@@ -2148,12 +2124,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
 [node name="GL_Panel_Floor_Wood_06" parent="Map/Floor1/Quarters/Floor" unique_id=1557999886 instance=ExtResource("5_7b0fe")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 3)
 
-[node name="GL_Panel_Floor_Wood_17" parent="Map/Floor1/Quarters/Floor" unique_id=881141221 instance=ExtResource("5_7b0fe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3841858e-07, 0, 5)
-
-[node name="GL_Panel_Floor_Wood_23" parent="Map/Floor1/Quarters/Floor" unique_id=1306028825 instance=ExtResource("5_7b0fe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9999998, 0, 5)
-
 [node name="GL_Panel_Floor_Wood_Corner" parent="Map/Floor1/Quarters/Floor" unique_id=1601149379 instance=ExtResource("2_ji0kb")]
 
 [node name="GL_Panel_Floor_Wood_Corner3" parent="Map/Floor1/Quarters/Floor" unique_id=1008436048 instance=ExtResource("2_ji0kb")]
@@ -2263,18 +2233,6 @@ transform = Transform3D(1, 0, -8.940697e-08, 0, 1, 0, 8.940697e-08, 0, 1, 0, 1, 
 [node name="GL_Panel_Wall_Mid_Column27" parent="Map/Floor1/Quarters/Walls" unique_id=553624249 instance=ExtResource("9_m5qlg")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 4, 2, 0)
 
-[node name="GL_Panel_Wall_Architrave_Column11" parent="Map/Floor1/Quarters/Walls" unique_id=1915638033 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 0, 6)
-
-[node name="GL_Panel_Wall_Mid_Column29" parent="Map/Floor1/Quarters/Walls" unique_id=270882820 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 1, 6)
-
-[node name="GL_Panel_Wall_Mid_Column30" parent="Map/Floor1/Quarters/Walls" unique_id=414648784 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 2, 6)
-
-[node name="GL_Panel_Wall_Mid_Column31" parent="Map/Floor1/Quarters/Walls" unique_id=1406231489 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 4, 3, 6)
-
 [node name="GL_Panel_Wall_Architrave_Column12" parent="Map/Floor1/Quarters/Walls" unique_id=982210874 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 4, 0, 3)
 
@@ -2283,18 +2241,6 @@ transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 4,
 
 [node name="GL_Panel_Wall_Mid_Column33" parent="Map/Floor1/Quarters/Walls" unique_id=36283981 instance=ExtResource("9_m5qlg")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 4, 2, 3)
-
-[node name="GL_Panel_Wall_Architrave_Column15" parent="Map/Floor1/Quarters/Walls" unique_id=379908610 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 0, 6)
-
-[node name="GL_Panel_Wall_Mid_Column41" parent="Map/Floor1/Quarters/Walls" unique_id=470791537 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 1, 6)
-
-[node name="GL_Panel_Wall_Mid_Column42" parent="Map/Floor1/Quarters/Walls" unique_id=475141836 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 2, 6)
-
-[node name="GL_Panel_Wall_Mid_Column43" parent="Map/Floor1/Quarters/Walls" unique_id=429216076 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 0, 3, 6)
 
 [node name="GL_Panel_Wall_Architrave_Column16" parent="Map/Floor1/Quarters/Walls" unique_id=1034019221 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 0, 0, 3)
@@ -2493,36 +2439,6 @@ transform = Transform3D(1, 0, -5.7620454e-08, 0, 1, 0, 5.7620454e-08, 0, 1, 5.00
 
 [node name="GL_Asset_Corridor_Alcove_2x3_EndOpening" parent="Map/Floor1/Quarters/Walls" unique_id=1079693730 instance=ExtResource("22_adjyi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9999995, -0.001, 6)
-
-[node name="GL_Panel_Wall_Architrave11" parent="Map/Floor1/Quarters/Walls" unique_id=1081267047 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 3.9999995, 4, 5)
-
-[node name="GL_Panel_Wall_Architrave_Column" parent="Map/Floor1/Quarters/Walls" unique_id=245219389 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.9999998, 4, 3)
-
-[node name="GL_Panel_Wall_Architrave12" parent="Map/Floor1/Quarters/Walls" unique_id=1461260017 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 3.9999998, 4, 2)
-
-[node name="GL_Panel_Wall_Architrave_Column2" parent="Map/Floor1/Quarters/Walls" unique_id=1568831398 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 4, 0)
-
-[node name="GL_Panel_Wall_Architrave_Column20" parent="Map/Floor1/Quarters/Walls" unique_id=1839488383 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 3.9999998, 4, 3)
-
-[node name="GL_Panel_Wall_Architrave13" parent="Map/Floor1/Quarters/Walls" unique_id=306737773 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -4.7683716e-07, 4, 5)
-
-[node name="GL_Panel_Wall_Architrave_Column21" parent="Map/Floor1/Quarters/Walls" unique_id=1328791826 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.3841858e-07, 4, 3)
-
-[node name="GL_Panel_Wall_Architrave14" parent="Map/Floor1/Quarters/Walls" unique_id=2019138955 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -2.3841858e-07, 4, 2)
-
-[node name="GL_Panel_Wall_Architrave_Column22" parent="Map/Floor1/Quarters/Walls" unique_id=1311274540 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4, 0)
-
-[node name="GL_Panel_Wall_Architrave_Column23" parent="Map/Floor1/Quarters/Walls" unique_id=548669795 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, -2.3841858e-07, 4, 3)
 
 [node name="GL_Asset_Door_Column_Split" parent="Map/Floor1/Quarters/Walls" unique_id=123723922 instance=ExtResource("39_adjyi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9999995, 0, 5)
@@ -4665,15 +4581,6 @@ transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 12
 [node name="GL_Panel_Wall_Architrave_Column60" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1885417473 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4, 4)
 
-[node name="GL_Panel_Wall_Mid_Column86" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=2032792331 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 3, 4)
-
-[node name="GL_Panel_Wall_Mid_Column87" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1215389441 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 4, 4)
-
-[node name="GL_Panel_Wall_Mid_Column95" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=2037605581 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 11, 3, 4)
-
 [node name="GL_Panel_Wall_Architrave_Column30" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=428803976 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, -5.7620454e-08, 0, 1, 0, 5.7620454e-08, 0, 1, 14, 0, 4)
 
@@ -4800,24 +4707,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 
 [node name="GL_Panel_Wall_Mid22" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=174183721 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 2, 4)
 
-[node name="GL_Panel_Wall_Mid11" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1961342715 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 3)
-
-[node name="GL_Panel_Wall_Mid12" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1624458411 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 2)
-
-[node name="GL_Panel_Wall_Mid13" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1980292507 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 1)
-
-[node name="GL_Panel_Wall_Mid16" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1521899425 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 1)
-
-[node name="GL_Panel_Wall_Mid17" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1594925542 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 2)
-
-[node name="GL_Panel_Wall_Mid18" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1075544579 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 3)
-
 [node name="GL_Panel_Wall_Mid31" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=844502918 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 1, 3)
 
@@ -4844,27 +4733,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 
 
 [node name="GL_Panel_Wall_Mid52" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=2074706330 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 2, 4)
-
-[node name="GL_Panel_Wall_Mid42" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=629408649 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 1)
-
-[node name="GL_Panel_Wall_Mid44" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=611758221 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 2)
-
-[node name="GL_Panel_Wall_Mid45" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1434384108 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 3)
-
-[node name="GL_Panel_Wall_Mid47" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=808507736 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 1)
-
-[node name="GL_Panel_Wall_Mid48" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1050349763 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 2)
-
-[node name="GL_Panel_Wall_Mid49" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=95338517 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 3)
-
-[node name="GL_Panel_Wall_Mid_Column" parent="Map/Floor1/Rooms/Room1/Walls" unique_id=1562918722 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 4)
 
 [node name="Ceiling" type="Node3D" parent="Map/Floor1/Rooms/Room1" unique_id=1378421654]
 
@@ -5008,15 +4876,6 @@ transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 12
 [node name="GL_Panel_Wall_Architrave_Column60" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1500718749 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4, 4)
 
-[node name="GL_Panel_Wall_Mid_Column86" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=906394572 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 3, 4)
-
-[node name="GL_Panel_Wall_Mid_Column87" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1244133837 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 4, 4)
-
-[node name="GL_Panel_Wall_Mid_Column95" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1791588289 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 11, 3, 4)
-
 [node name="GL_Panel_Wall_Architrave_Column30" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1662306348 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, -5.7620454e-08, 0, 1, 0, 5.7620454e-08, 0, 1, 14, 0, 4)
 
@@ -5143,24 +5002,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 
 [node name="GL_Panel_Wall_Mid22" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=334834429 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 2, 4)
 
-[node name="GL_Panel_Wall_Mid11" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=72240323 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 3)
-
-[node name="GL_Panel_Wall_Mid12" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1922498207 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 2)
-
-[node name="GL_Panel_Wall_Mid13" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1829832397 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 1)
-
-[node name="GL_Panel_Wall_Mid16" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1464283250 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 1)
-
-[node name="GL_Panel_Wall_Mid17" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1634877156 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 2)
-
-[node name="GL_Panel_Wall_Mid18" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=854899818 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 3)
-
 [node name="GL_Panel_Wall_Mid31" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1620634740 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 1, 3)
 
@@ -5187,27 +5028,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 
 
 [node name="GL_Panel_Wall_Mid52" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1547396755 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 2, 4)
-
-[node name="GL_Panel_Wall_Mid42" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1705642153 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 1)
-
-[node name="GL_Panel_Wall_Mid44" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1592754781 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 2)
-
-[node name="GL_Panel_Wall_Mid45" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1538586565 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 3)
-
-[node name="GL_Panel_Wall_Mid47" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1277121079 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 1)
-
-[node name="GL_Panel_Wall_Mid48" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1578472362 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 2)
-
-[node name="GL_Panel_Wall_Mid49" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=1789303257 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 3)
-
-[node name="GL_Panel_Wall_Mid_Column" parent="Map/Floor1/Rooms/Room2/Walls" unique_id=368471351 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 4)
 
 [node name="Ceiling" type="Node3D" parent="Map/Floor1/Rooms/Room2" unique_id=1309506579]
 
@@ -5337,15 +5157,6 @@ transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 12
 [node name="GL_Panel_Wall_Architrave_Column60" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1536192668 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4, 4)
 
-[node name="GL_Panel_Wall_Mid_Column86" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=920915593 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 3, 4)
-
-[node name="GL_Panel_Wall_Mid_Column87" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1417388336 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 4, 4)
-
-[node name="GL_Panel_Wall_Mid_Column95" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1523457292 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 11, 3, 4)
-
 [node name="GL_Panel_Wall_Architrave_Column30" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1602557682 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, -5.7620454e-08, 0, 1, 0, 5.7620454e-08, 0, 1, 14, 0, 4)
 
@@ -5472,24 +5283,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 
 [node name="GL_Panel_Wall_Mid22" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=240229598 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 2, 4)
 
-[node name="GL_Panel_Wall_Mid11" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1454870676 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 3)
-
-[node name="GL_Panel_Wall_Mid12" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1161730799 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 2)
-
-[node name="GL_Panel_Wall_Mid13" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1759251429 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 1)
-
-[node name="GL_Panel_Wall_Mid16" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=112980015 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 1)
-
-[node name="GL_Panel_Wall_Mid17" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1070343816 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 2)
-
-[node name="GL_Panel_Wall_Mid18" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=257934926 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 3)
-
 [node name="GL_Panel_Wall_Mid31" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1913064925 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 1, 3)
 
@@ -5516,27 +5309,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 
 
 [node name="GL_Panel_Wall_Mid52" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1764182916 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 2, 4)
-
-[node name="GL_Panel_Wall_Mid42" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1714194894 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 1)
-
-[node name="GL_Panel_Wall_Mid44" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=215248521 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 2)
-
-[node name="GL_Panel_Wall_Mid45" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1391101952 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 3)
-
-[node name="GL_Panel_Wall_Mid47" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=214259423 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 1)
-
-[node name="GL_Panel_Wall_Mid48" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1128400281 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 2)
-
-[node name="GL_Panel_Wall_Mid49" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=1207151043 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 3)
-
-[node name="GL_Panel_Wall_Mid_Column" parent="Map/Floor1/Rooms/Room3/Walls" unique_id=774191666 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 4)
 
 [node name="Ceiling" type="Node3D" parent="Map/Floor1/Rooms/Room3" unique_id=1719624873]
 
@@ -5688,15 +5460,6 @@ transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 12
 [node name="GL_Panel_Wall_Architrave_Column60" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=336209334 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4, 4)
 
-[node name="GL_Panel_Wall_Mid_Column86" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=65080757 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 3, 4)
-
-[node name="GL_Panel_Wall_Mid_Column87" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1125621964 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 15, 4, 4)
-
-[node name="GL_Panel_Wall_Mid_Column95" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=262343857 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 11, 3, 4)
-
 [node name="GL_Panel_Wall_Architrave_Column30" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1656288179 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, -5.7620454e-08, 0, 1, 0, 5.7620454e-08, 0, 1, 14, 0, 4.001)
 
@@ -5830,31 +5593,13 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.1
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.172155, 2, 4)
 
 [node name="GL_Panel_Wall_Architrave45" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=569425918 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.821396, 0, 0.008227825)
+transform = Transform3D(0.7815743, 0, 1.7484554e-07, 0, 1, 0, -1.3665479e-07, 0, 0.99999994, 18.821396, 0, 0.008227825)
 
 [node name="GL_Panel_Wall_Mid24" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1553610442 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.821396, 2, 0.008227825)
+transform = Transform3D(0.7815743, 0, 1.7484554e-07, 0, 1, 0, -1.3665479e-07, 0, 0.99999994, 18.821396, 2, 0.008227825)
 
 [node name="GL_Panel_Wall_Mid25" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=784387447 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.821396, 3, 0.008227825)
-
-[node name="GL_Panel_Wall_Mid11" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1253048894 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 3)
-
-[node name="GL_Panel_Wall_Mid12" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=410662511 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 2)
-
-[node name="GL_Panel_Wall_Mid13" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=2141230620 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 1)
-
-[node name="GL_Panel_Wall_Mid16" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1099372657 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 1)
-
-[node name="GL_Panel_Wall_Mid17" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1445567298 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 2)
-
-[node name="GL_Panel_Wall_Mid18" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1003460753 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 3)
+transform = Transform3D(0.7815743, 0, 1.7484554e-07, 0, 1, 0, -1.3665479e-07, 0, 0.99999994, 18.821396, 3, 0.008227825)
 
 [node name="GL_Panel_Wall_Mid31" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=2071253773 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 1, 3)
@@ -5882,27 +5627,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 
 
 [node name="GL_Panel_Wall_Mid52" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=355365614 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 2, 4)
-
-[node name="GL_Panel_Wall_Mid42" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=466394202 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 1)
-
-[node name="GL_Panel_Wall_Mid44" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=1093941290 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 2)
-
-[node name="GL_Panel_Wall_Mid45" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=570325848 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 3)
-
-[node name="GL_Panel_Wall_Mid47" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=383336834 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 1)
-
-[node name="GL_Panel_Wall_Mid48" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=2090887613 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 2)
-
-[node name="GL_Panel_Wall_Mid49" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=2082236636 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 3)
-
-[node name="GL_Panel_Wall_Mid_Column" parent="Map/Floor1/Rooms/Room4/Walls" unique_id=157459445 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 4)
 
 [node name="Ceiling" type="Node3D" parent="Map/Floor1/Rooms/Room4" unique_id=114888881]
 
@@ -6188,9 +5912,6 @@ transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 12
 [node name="GL_Panel_Wall_Architrave_Column60" parent="Map/Floor1/Buanderie/Walls" unique_id=1480750200 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12.131758, 4, 4.0053477)
 
-[node name="GL_Panel_Wall_Mid_Column95" parent="Map/Floor1/Buanderie/Walls" unique_id=1604770 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, 11, 3, 4)
-
 [node name="GL_Panel_Wall_Architrave_Column30" parent="Map/Floor1/Buanderie/Walls" unique_id=822537785 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, -5.7620454e-08, 0, 1, 0, 5.7620454e-08, 0, 1, 13.860981, 0, 4)
 
@@ -6239,21 +5960,6 @@ transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 14
 [node name="GL_Panel_Wall_Architrave_Column76" parent="Map/Floor1/Buanderie/Walls" unique_id=1719805528 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4, 5)
 
-[node name="GL_Panel_Wall_Architrave_Column77" parent="Map/Floor1/Buanderie/Walls" unique_id=71192688 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 14, 4, -2)
-
-[node name="GL_Panel_Wall_Architrave_Column84" parent="Map/Floor1/Buanderie/Walls" unique_id=2125196949 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 12, 4, -2)
-
-[node name="GL_Panel_Wall_Architrave_Column78" parent="Map/Floor1/Buanderie/Walls" unique_id=1458269768 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4, -2)
-
-[node name="GL_Panel_Wall_Architrave_Column82" parent="Map/Floor1/Buanderie/Walls" unique_id=313013250 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 16, 4, -2)
-
-[node name="GL_Panel_Wall_Architrave_Column83" parent="Map/Floor1/Buanderie/Walls" unique_id=208000834 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 4, -2)
-
 [node name="GL_Panel_Wall_Architrave_Column85" parent="Map/Floor1/Buanderie/Walls" unique_id=1937256857 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 16, 0, -2)
 
@@ -6263,20 +5969,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -2)
 [node name="GL_Panel_Wall_Architrave_Column87" parent="Map/Floor1/Buanderie/Walls" unique_id=204833817 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 12, 0, -2.001)
 
-[node name="GL_Panel_Wall_Architrave_Column92" parent="Map/Floor1/Buanderie/Walls" unique_id=555662476 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 16, 4, -6)
-
 [node name="GL_Panel_Wall_Architrave_Column93" parent="Map/Floor1/Buanderie/Walls" unique_id=2027001481 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 16, 0, -6)
 
-[node name="GL_Panel_Wall_Architrave_Column90" parent="Map/Floor1/Buanderie/Walls" unique_id=323776340 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 1.4702742e-07, 0, 1, 0, -1.4702742e-07, 0, 1, 8, 4, -2.0003996)
-
 [node name="GL_Panel_Wall_Architrave_Column91" parent="Map/Floor1/Buanderie/Walls" unique_id=1569754938 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, 1.4702742e-07, 0, 1, 0, -1.4702742e-07, 0, 1, 8, 0, -1.9993997)
-
-[node name="GL_Panel_Wall_Architrave_Column94" parent="Map/Floor1/Buanderie/Walls" unique_id=314662518 instance=ExtResource("8_bmojn")]
-transform = Transform3D(1, 0, 1.4702742e-07, 0, 1, 0, -1.4702742e-07, 0, 1, 8, 4, -6.0003996)
 
 [node name="GL_Panel_Wall_Architrave_Column95" parent="Map/Floor1/Buanderie/Walls" unique_id=230312005 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, 1.4702742e-07, 0, 1, 0, -1.4702742e-07, 0, 1, 8, 0, -5.9993997)
@@ -6305,9 +6002,6 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, 
 [node name="GL_Panel_Wall_Architrave_Column79" parent="Map/Floor1/Buanderie/Walls" unique_id=1574907765 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 14, 4, -1)
 
-[node name="GL_Panel_Wall_Architrave_Column81" parent="Map/Floor1/Buanderie/Walls" unique_id=1674634824 instance=ExtResource("8_bmojn")]
-transform = Transform3D(-1, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, -1, 15.50388, 4, 0)
-
 [node name="GL_Panel_Wall_Architrave_Column80" parent="Map/Floor1/Buanderie/Walls" unique_id=1804165532 instance=ExtResource("8_bmojn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4, -1)
 
@@ -6329,18 +6023,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 
 [node name="GL_Panel_Wall_Architrave43" parent="Map/Floor1/Buanderie/Walls" unique_id=38736561 instance=ExtResource("24_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 0, 4)
 
-[node name="GL_Panel_Wall_Architrave41" parent="Map/Floor1/Buanderie/Walls" unique_id=417936141 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 1)
-
-[node name="GL_Panel_Wall_Architrave47" parent="Map/Floor1/Buanderie/Walls" unique_id=882049337 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 2)
-
-[node name="GL_Panel_Wall_Architrave48" parent="Map/Floor1/Buanderie/Walls" unique_id=735027382 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 3)
-
-[node name="GL_Panel_Wall_Architrave49" parent="Map/Floor1/Buanderie/Walls" unique_id=1563078470 instance=ExtResource("24_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 4, 4)
-
 [node name="GL_Panel_Wall_Architrave46" parent="Map/Floor1/Buanderie/Walls" unique_id=765817901 instance=ExtResource("24_v21xf")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15, 4, 4)
 
@@ -6350,20 +6032,17 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 
 [node name="GL_Panel_Wall_Mid22" parent="Map/Floor1/Buanderie/Walls" unique_id=491851846 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 2, 4)
 
-[node name="GL_Panel_Wall_Mid36" parent="Map/Floor1/Buanderie/Walls" unique_id=575457212 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 4)
-
 [node name="GL_Panel_Wall_Architrave44" parent="Map/Floor1/Buanderie/Walls" unique_id=341989811 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 0, 4)
+transform = Transform3D(0.9111358, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 0, 4)
 
 [node name="GL_Panel_Wall_Mid23" parent="Map/Floor1/Buanderie/Walls" unique_id=1272500369 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 1, 4)
+transform = Transform3D(0.9111358, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 1, 4)
 
 [node name="GL_Panel_Wall_Mid24" parent="Map/Floor1/Buanderie/Walls" unique_id=859363209 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 2, 4)
+transform = Transform3D(0.9111358, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 2, 4)
 
 [node name="GL_Panel_Wall_Mid29" parent="Map/Floor1/Buanderie/Walls" unique_id=1544023330 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 3, 4)
+transform = Transform3D(0.9111358, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 3, 4)
 
 [node name="GL_Panel_Wall_Mid30" parent="Map/Floor1/Buanderie/Walls" unique_id=379492803 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.853975, 3, 4)
@@ -6412,15 +6091,6 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.1
 
 [node name="GL_Panel_Wall_Mid28" parent="Map/Floor1/Buanderie/Walls" unique_id=681392132 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.326288, 4, 0)
-
-[node name="GL_Panel_Wall_Mid11" parent="Map/Floor1/Buanderie/Walls" unique_id=1966815652 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 3)
-
-[node name="GL_Panel_Wall_Mid12" parent="Map/Floor1/Buanderie/Walls" unique_id=315097179 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 2)
-
-[node name="GL_Panel_Wall_Mid13" parent="Map/Floor1/Buanderie/Walls" unique_id=50920484 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 3, 1)
 
 [node name="GL_Panel_Wall_Mid31" parent="Map/Floor1/Buanderie/Walls" unique_id=1838719528 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 1, 3)
@@ -6480,31 +6150,10 @@ transform = Transform3D(1, 0, 1.172251e-07, 0, 1, 0, -1.172251e-07, 0, 1, 13.861
 transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 13.8617935, 4, 0.0028800964)
 
 [node name="GL_Panel_Wall_Mid54" parent="Map/Floor1/Buanderie/Walls" unique_id=1249878311 instance=ExtResource("10_v21xf")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 14.821396, 1, 0.008227825)
+transform = Transform3D(0.7815743, 0, 1.7484554e-07, 0, 1, 0, -1.3665479e-07, 0, 0.99999994, 14.821396, 1, 0.008227825)
 
 [node name="GL_Panel_Wall_Mid52" parent="Map/Floor1/Buanderie/Walls" unique_id=67838710 instance=ExtResource("10_v21xf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 2, 4)
-
-[node name="GL_Panel_Wall_Mid42" parent="Map/Floor1/Buanderie/Walls" unique_id=1409290828 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 1)
-
-[node name="GL_Panel_Wall_Mid44" parent="Map/Floor1/Buanderie/Walls" unique_id=229026412 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 2)
-
-[node name="GL_Panel_Wall_Mid45" parent="Map/Floor1/Buanderie/Walls" unique_id=1131920080 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 3, 3)
-
-[node name="GL_Panel_Wall_Mid47" parent="Map/Floor1/Buanderie/Walls" unique_id=1904991042 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 1)
-
-[node name="GL_Panel_Wall_Mid48" parent="Map/Floor1/Buanderie/Walls" unique_id=1894906981 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 2)
-
-[node name="GL_Panel_Wall_Mid49" parent="Map/Floor1/Buanderie/Walls" unique_id=224414664 instance=ExtResource("10_v21xf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 3)
-
-[node name="GL_Panel_Wall_Mid_Column" parent="Map/Floor1/Buanderie/Walls" unique_id=276569775 instance=ExtResource("9_m5qlg")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 4, 4)
 
 [node name="GL_Panel_Wall_Architrave_Column18" parent="Map/Floor1/Buanderie/Walls" unique_id=810607260 instance=ExtResource("8_bmojn")]
 transform = Transform3D(-1.0133184e-07, 0, -1, 0, 1, 0, 1, 0, -1.0133184e-07, 8, 0, -5.999694)
@@ -6611,12 +6260,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -2)
 [node name="GL_Panel_Wall_Architrave2" parent="Map/Floor1/Buanderie/Walls" unique_id=1376288037 instance=ExtResource("24_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -2)
 
-[node name="GL_Panel_Wall_Architrave3" parent="Map/Floor1/Buanderie/Walls" unique_id=610949897 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4, -2)
-
-[node name="GL_Panel_Wall_Architrave4" parent="Map/Floor1/Buanderie/Walls" unique_id=1968134562 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -2)
-
 [node name="GL_Panel_Wall_Mid4" parent="Map/Floor1/Buanderie/Walls" unique_id=691637574 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1, -2)
 
@@ -6650,12 +6293,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -6)
 [node name="GL_Panel_Wall_Architrave6" parent="Map/Floor1/Buanderie/Walls" unique_id=1905515422 instance=ExtResource("24_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -6)
 
-[node name="GL_Panel_Wall_Architrave7" parent="Map/Floor1/Buanderie/Walls" unique_id=1424228600 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 4, -6)
-
-[node name="GL_Panel_Wall_Architrave8" parent="Map/Floor1/Buanderie/Walls" unique_id=39185318 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 4, -6)
-
 [node name="GL_Panel_Wall_Mid16" parent="Map/Floor1/Buanderie/Walls" unique_id=874877845 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1, -6)
 
@@ -6680,12 +6317,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -6)
 [node name="GL_Panel_Wall_Architrave10" parent="Map/Floor1/Buanderie/Walls" unique_id=2074400503 instance=ExtResource("24_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -6)
 
-[node name="GL_Panel_Wall_Architrave11" parent="Map/Floor1/Buanderie/Walls" unique_id=1448118136 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4, -6)
-
-[node name="GL_Panel_Wall_Architrave12" parent="Map/Floor1/Buanderie/Walls" unique_id=176405291 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4, -6)
-
 [node name="GL_Panel_Wall_Mid55" parent="Map/Floor1/Buanderie/Walls" unique_id=1637525548 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1, -6)
 
@@ -6709,12 +6340,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -6)
 
 [node name="GL_Panel_Wall_Architrave17" parent="Map/Floor1/Buanderie/Walls" unique_id=1951048369 instance=ExtResource("24_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -6)
-
-[node name="GL_Panel_Wall_Architrave18" parent="Map/Floor1/Buanderie/Walls" unique_id=1625418230 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4, -6)
-
-[node name="GL_Panel_Wall_Architrave19" parent="Map/Floor1/Buanderie/Walls" unique_id=1378135910 instance=ExtResource("24_v21xf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -6)
 
 [node name="GL_Panel_Wall_Mid61" parent="Map/Floor1/Buanderie/Walls" unique_id=1991661107 instance=ExtResource("10_v21xf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1, -6)
